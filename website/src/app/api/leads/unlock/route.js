@@ -55,6 +55,15 @@ export async function POST(req) {
     }
 
     const profile = profiles[0];
+    console.log("UNLOCK DEBUG: Profile retrieved:", profile);
+
+    if (!profile.id) {
+      console.error("UNLOCK DEBUG: Profile ID is missing", profile);
+      return NextResponse.json({
+        success: false,
+        message: "Invalid tradesperson profile data"
+      }, { status: 500 });
+    }
 
     // Check credits
     if (profile.credits < LEAD_COST) {
@@ -82,7 +91,8 @@ export async function POST(req) {
     // Check if already unlocked
     const [existingLeads] = await db.query(
       `SELECT * FROM leads WHERE job_id = ? AND tradesperson_id = ? AND is_unlocked = TRUE LIMIT 1`,
-      [jobId, profile.id]
+      [jobId, userId]
+      
     );
 
     if (existingLeads && existingLeads.length > 0) {
@@ -107,7 +117,7 @@ export async function POST(req) {
       const [result] = await db.query(
         `INSERT INTO leads (job_id, tradesperson_id, message, price_estimate, is_unlocked, unlocked_at) 
            VALUES (?, ?, ?, ?, TRUE, NOW())`,
-        [jobId, profile.id, message.trim(), cleanPrice]
+        [jobId, userId, message.trim(), cleanPrice]
       );
       leadResult = result;
     } catch (err) {
