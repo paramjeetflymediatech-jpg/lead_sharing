@@ -163,13 +163,23 @@ function JobCard({ job, navigation }) {
 
             <View style={styles.jobDetails}>
                 <View style={styles.detailItem}>
-                    <Feather name="map-pin" size={12} color="#6B7280" />
-                    <Text style={styles.detailText}>{job.postcode || "N/A"}</Text>
+                    <Feather name="map-pin" size={12} color="#6B7280" style={{ marginRight: 4 }} />
+                    <Text style={styles.detailText}>
+                        {job.city && job.postcode
+                            ? `${job.city}, ${job.postcode}`
+                            : job.postcode || job.city || "Location not specified"}
+                    </Text>
                 </View>
                 <View style={styles.detailItem}>
-                    <Feather name="clock" size={12} color="#6B7280" />
+                    <Feather name="clock" size={12} color="#6B7280" style={{ marginRight: 4 }} />
                     <Text style={styles.detailText}>
-                        {job.start_time ? job.start_time.replace(/_/g, " ").toLowerCase() : "flexible"}
+                        {job.start_time
+                            ? job.start_time
+                                .toLowerCase()
+                                .split("_")
+                                .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+                                .join(" ")
+                            : "Flexible"}
                     </Text>
                 </View>
             </View>
@@ -317,5 +327,26 @@ const styles = StyleSheet.create({
         fontSize: normalize(12),
         color: "#9CA3AF",
         fontStyle: "italic",
+    },
+
+    jobDetails: {
+        marginTop: 8,
+    },
+
+    detailItem: {
+        flexDirection: "row",      // icon + text horizontal
+        alignItems: "center",      // vertical center
+        marginBottom: 6,
+    },
+
+    detailText: {
+        fontSize: 13,
+        color: "#6B7280",
+        flexShrink: 1,             // prevents breaking layout
+    },
+    footer: {
+        flexDirection: "row",
+        justifyContent: "flex-end",  // pushes content to right
+        alignItems: "center",
     },
 });

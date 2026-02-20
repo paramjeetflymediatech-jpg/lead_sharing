@@ -34,8 +34,24 @@ export default function JobDetailsScreen({ route, navigation }) {
                 homeownerAPI.getJobLeads(jobId).catch(() => []),
             ]);
 
-            // Extract job from the response structure: { success, data: { job, leads }, message }
-            const jobData = jobResponse?.data?.job || jobResponse;
+            // Extract job from the response structure: { success, data: { ...job, leadCount }, message }
+            // The API returns job fields at the top level of `data` (e.g. data.id, data.has_rated)
+            // But sometimes it might be nested in `data.job` depending on the endpoint variant.
+
+            // Check if jobResponse IS the data object or if it has a .data property
+            // The apiCall wrapper returns response.json(), so jobResponse = { success: true, data: { ... } }
+            // Or if it failed, maybe something else.
+
+            // Assuming jobResponse.data IS the job object (from route.js verified earlier)
+            const jobData = jobResponse?.data?.job || jobResponse?.data || jobResponse;
+
+            console.log('📝 LOADED JOB DATA:', {
+                id: jobData?.id || jobData?._id,
+                status: jobData?.status,
+                has_rated: jobData?.has_rated,
+                hasRated: jobData?.hasRated
+            });
+
             setJob(jobData);
 
             // Extract leads: API returns { success, data: [...leads], count }
@@ -43,9 +59,11 @@ export default function JobDetailsScreen({ route, navigation }) {
             console.log('Leads data:', leadsData);
             console.log('Extracted leads:', leadsList);
             setLeads(leadsList);
+            return { job: jobData, leads: leadsList };
         } catch (error) {
             console.error("Error loading job details:", error);
             Alert.alert("Error", "Failed to load job details");
+            return { job: null, leads: [] };
         } finally {
             setLoading(false);
         }
@@ -87,42 +105,36 @@ export default function JobDetailsScreen({ route, navigation }) {
                             Alert.alert("Success", "Job marked as completed!");
 
                             // Reload job details and wait for it to complete
-                            await loadJobDetails();
+                            const { job: updatedJob, leads: updatedLeads } = await loadJobDetails();
 
                             // Show rating modal after job details are refreshed
-                            // Small delay to ensure state is updated
-                            setTimeout(() => {
-                                // Look for hired tradesperson in the current job and leads state
-                                const hiredTradespersonId = job?.hired_tradesperson_id;
+                            // Look for hired tradesperson in the updated data
+                            const hiredTradespersonId = updatedJob?.hired_tradesperson_id;
 
-                                console.log('Job hired_tradesperson_id:', hiredTradespersonId);
-                                console.log('Current leads:', leads);
+                            console.log('Updated job hired_tradesperson_id:', hiredTradespersonId);
+                            console.log('Updated leads:', updatedLeads);
 
-                                // If job doesn't have hired_tradesperson_id, try to find from leads with HIRED status
-                                let tradespersonId = hiredTradespersonId;
-                                let tradespersonName = job?.hired_tradesperson_name;
+                            // If job doesn't have hired_tradesperson_id, try to find from leads with HIRED status
+                            let tradespersonId = hiredTradespersonId;
+                            let tradespersonName = updatedJob?.hired_tradesperson_name;
 
-                                if (!tradespersonId) {
-                                    const hiredLead = leads.find(l => l.status === 'HIRED');
-                                    console.log('Found hired lead:', hiredLead);
-                                    if (hiredLead) {
-                                        tradespersonId = hiredLead.tradesperson_id;
-                                        tradespersonName = hiredLead.tradesperson_name || hiredLead.company_name;
-                                    }
+                            if (!tradespersonId) {
+                                const hiredLead = updatedLeads.find(l => l.status === 'HIRED');
+                                console.log('Found hired lead:', hiredLead);
+                                if (hiredLead) {
+                                    tradespersonId = hiredLead.tradesperson_id;
+                                    tradespersonName = hiredLead.tradesperson_name || hiredLead.company_name;
                                 }
+                            }
 
-                                console.log('Final tradesperson ID:', tradespersonId);
-                                console.log('Final tradesperson name:', tradespersonName);
+                            console.log('Final tradesperson ID:', tradespersonId);
+                            console.log('Final tradesperson name:', tradespersonName);
 
-                                if (tradespersonId) {
-                                    setSelectedTradespersonName(tradespersonName || 'this tradesperson');
-                                    setSelectedTradespersonId(tradespersonId);
-                                    setRatingModalVisible(true);
-                                } else {
-                                    console.log('❌ No hired tradesperson found');
-                                    Alert.alert('Info', 'Unable to find hired tradesperson for rating.');
-                                }
-                            }, 800);
+                            if (tradespersonId) {
+                                setSelectedTradespersonName(tradespersonName || 'this tradesperson');
+                                setSelectedTradespersonId(tradespersonId);
+                                setRatingModalVisible(true);
+                            }
                         } catch (error) {
                             Alert.alert("Error", error.message || "Failed to complete job");
                         }
@@ -135,8 +147,17 @@ export default function JobDetailsScreen({ route, navigation }) {
     async function handleSubmitRating(rating, review) {
         if (!selectedTradespersonId) {
             Alert.alert("Error", "Tradesperson information missing");
-            throw new Error("Tradesperson ID missing");
+            console.error("❌ Stats: Tradesperson ID is null or undefined");
+            return;
         }
+
+        console.log("📝 Submitting rating:", {
+            jobId,
+            tradespersonId: selectedTradespersonId,
+            rating,
+            review
+        });
+
         try {
             await homeownerAPI.rateJob(jobId, selectedTradespersonId, rating, review);
             Alert.alert("Success", "Thank you for your feedback!");
@@ -197,7 +218,7 @@ export default function JobDetailsScreen({ route, navigation }) {
                         <Text style={styles.detailValue}>
                             {job.city && job.postcode
                                 ? `${job.city}, ${job.postcode}`
-                                : job.postcode || job.city || "N/A"}
+                                : job.postcode || job.city || "Location not specified"}
                         </Text>
                     </View>
                 </View>
@@ -220,7 +241,11 @@ export default function JobDetailsScreen({ route, navigation }) {
                         <Text style={styles.detailLabel}>Start Time</Text>
                         <Text style={styles.detailValue}>
                             {job.start_time
-                                ? job.start_time.replace(/_/g, " ")
+                                ? job.start_time
+                                    .toLowerCase()
+                                    .split("_")
+                                    .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+                                    .join(" ")
                                 : "Flexible"}
                         </Text>
                     </View>
@@ -308,7 +333,7 @@ export default function JobDetailsScreen({ route, navigation }) {
             )}
 
             {/* Rating Section (shown when COMPLETED and not rated) */}
-            {job.status === "COMPLETED" && !job.has_rated && (
+            {job.status === "COMPLETED" && !(job.has_rated || job.hasRated) && (
                 <View style={styles.section}>
                     <View style={styles.ratingPrompt}>
                         <Feather name="star" size={24} color="#FCD34D" />
@@ -322,6 +347,10 @@ export default function JobDetailsScreen({ route, navigation }) {
                                 const hiredLead = leads.find(l => l.status === 'HIRED');
                                 if (hiredLead) {
                                     setSelectedTradespersonName(hiredLead.tradesperson_name || 'this tradesperson');
+                                    setSelectedTradespersonId(hiredLead.tradesperson_id);
+                                } else if (job?.hired_tradesperson_id) {
+                                    setSelectedTradespersonName(job.hired_tradesperson_name || 'this tradesperson');
+                                    setSelectedTradespersonId(job.hired_tradesperson_id);
                                 }
                                 setRatingModalVisible(true);
                             }}
@@ -333,11 +362,14 @@ export default function JobDetailsScreen({ route, navigation }) {
             )}
 
             {/* Rating Submitted Message */}
-            {job.status === "COMPLETED" && job.has_rated && (
+            {job.status === "COMPLETED" && (job.has_rated || job.hasRated) && (
                 <View style={styles.section}>
                     <View style={styles.ratedMessage}>
                         <Feather name="check-circle" size={24} color="#10B981" />
-                        <Text style={styles.ratedText}>Thank you for your feedback!</Text>
+                        <View style={{ marginLeft: 10 }}>
+                            <Text style={styles.ratedTitle}>Rating Submitted</Text>
+                            <Text style={styles.ratedText}>Thank you for rating this tradesperson!</Text>
+                        </View>
                     </View>
                 </View>
             )}
@@ -392,10 +424,10 @@ const styles = StyleSheet.create({
         fontWeight: "700",
     },
     title: {
-        fontSize: normalize(22),
-        fontWeight: "700",
+        fontSize: normalize(12),
+        fontWeight: "500",
         color: "#1F2937",
-        lineHeight: normalize(30),
+        lineHeight: normalize(17),
     },
     card: {
         backgroundColor: "#FFFFFF",
@@ -597,9 +629,15 @@ const styles = StyleSheet.create({
         borderWidth: 1,
         borderColor: '#A7F3D0',
     },
-    ratedText: {
+    ratedTitle: {
         fontSize: normalize(16),
-        fontWeight: '600',
+        fontWeight: '700',
+        color: '#065F46',
+        marginBottom: 2,
+    },
+    ratedText: {
+        fontSize: normalize(14),
+        fontWeight: '500',
         color: '#065F46',
     },
 });

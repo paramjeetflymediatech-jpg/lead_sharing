@@ -6,6 +6,13 @@
   role ENUM('HOMEOWNER', 'TRADESPERSON', 'ADMIN') DEFAULT 'HOMEOWNER',
   password_reset_token VARCHAR(255),
   password_reset_expires DATETIME,
+  auth_token VARCHAR(1000),
+  auth_token_expires DATETIME,
+  profile_image VARCHAR(255) DEFAULT NULL,
+  phone VARCHAR(50) DEFAULT NULL,
+  city VARCHAR(255) DEFAULT NULL,
+  postcode VARCHAR(20) DEFAULT NULL,
+  address_line1 VARCHAR(255) DEFAULT NULL,
   created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
   updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
 );
@@ -39,6 +46,8 @@ CREATE TABLE IF NOT EXISTS tradesperson_profiles (
   skills TEXT, -- JSON or comma-separated string
   service_areas TEXT, -- JSON or comma-separated string
   credits INT DEFAULT 5,
+  average_rating DECIMAL(3, 2) DEFAULT 0.00,
+  total_ratings INT DEFAULT 0,
   created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
   updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
@@ -180,3 +189,24 @@ CREATE TABLE IF NOT EXISTS migrations (
   executed_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
+CREATE TABLE IF NOT EXISTS push_tokens (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  user_id INT NOT NULL,
+  token VARCHAR(255) NOT NULL UNIQUE,
+  platform VARCHAR(50) DEFAULT 'mobile',
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);
+
+
+CREATE TABLE IF NOT EXISTS auth_tokens (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  user_id INT NOT NULL,
+  token VARCHAR(1000) NOT NULL,
+  device_id VARCHAR(255),
+  device_type VARCHAR(50),
+  expires_at DATETIME NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
+  INDEX idx_token (token(255))
+);
