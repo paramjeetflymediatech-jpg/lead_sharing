@@ -25,6 +25,7 @@ const STEPS = [
 ];
 
 export default function TradespersonOnboarding() {
+    console.log("[Onboarding] Component Rendering (SSR check)");
     const router = useRouter();
     const searchParams = useSearchParams();
     const { user, refreshUser } = useAuth();
@@ -47,6 +48,7 @@ export default function TradespersonOnboarding() {
     });
 
     useEffect(() => {
+        console.log(`[Onboarding] EFFECT: user=${!!user}, step=${searchParams.get("step")}`);
         if (user) {
             fetchProfile();
             const step = searchParams.get("step");
@@ -55,6 +57,7 @@ export default function TradespersonOnboarding() {
     }, [user, searchParams]);
 
     async function fetchProfile() {
+        console.log("[Onboarding] fetchProfile() called");
         try {
             const res = await fetch("/api/tradesperson/profile");
             const data = await res.json();
