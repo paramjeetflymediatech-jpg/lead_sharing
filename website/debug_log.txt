@@ -1,0 +1,1295 @@
+[2026-02-24T07:29:30.295Z] getCurrentUser ENTER
+[2026-02-24T07:29:30.337Z] getCurrentUser ENTER
+[2026-02-24T07:29:30.354Z] getCurrentUser ENTER
+[2026-02-24T07:29:30.361Z] getCurrentUser ENTER
+[2026-02-24T07:29:30.368Z] getCurrentUser ENTER
+[2026-02-24T07:29:30.377Z] getCurrentUser ENTER
+[2026-02-24T07:29:30.417Z] getCurrentUser ENTER
+[2026-02-24T07:29:30.439Z] getCurrentUser ENTER
+[2026-02-24T07:29:30.444Z] getCurrentUser ENTER
+[2026-02-24T07:29:30.448Z] getCurrentUser ENTER
+[2026-02-24T07:29:30.451Z] getCurrentUser ENTER
+[2026-02-24T07:29:30.453Z] getCurrentUser ENTER
+[2026-02-24T07:29:30.457Z] getCurrentUser ENTER
+[2026-02-24T07:29:30.460Z] getCurrentUser ENTER
+[2026-02-24T07:29:30.463Z] getCurrentUser ENTER
+[2026-02-24T07:29:30.471Z] getCurrentUser ENTER
+[2026-02-24T07:29:30.472Z] getCurrentUser ENTER
+[2026-02-24T07:29:30.480Z] getCurrentUser ENTER
+[2026-02-24T07:29:30.487Z] getCurrentUser ENTER
+[2026-02-24T07:29:30.487Z] getCurrentUser ENTER
+[2026-02-24T07:29:30.498Z] getCurrentUser ENTER
+[2026-02-24T07:29:54.690Z] User.findById START id=2
+[2026-02-24T07:29:54.700Z] User.findById START id=2
+[2026-02-24T07:29:54.707Z] User.findById QUERY DONE found=true
+[2026-02-24T07:29:54.728Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T07:29:54.728Z] User.findById START id=2
+[2026-02-24T07:29:54.756Z] User.findById QUERY DONE found=true
+[2026-02-24T07:29:54.766Z] User.findById QUERY DONE found=true
+[2026-02-24T07:29:55.273Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T07:29:55.273Z] User.findById START id=2
+[2026-02-24T07:29:55.274Z] User.findById QUERY DONE found=true
+[2026-02-24T07:29:59.459Z] getCurrentUser ENTER
+[2026-02-24T07:29:59.462Z] JWT verified for userId: 2
+[2026-02-24T07:29:59.462Z] User.findById START id=2
+[2026-02-24T07:29:59.465Z] User.findById QUERY DONE found=true
+[2026-02-24T07:29:59.465Z] User findById result: true
+[2026-02-24T07:30:04.080Z] getCurrentUser ENTER
+[2026-02-24T07:32:04.063Z] getCurrentUser ENTER
+[2026-02-24T07:32:04.064Z] JWT verified for userId: 2
+[2026-02-24T07:32:04.064Z] User.findById START id=2
+[2026-02-24T07:32:04.068Z] User.findById QUERY DONE found=true
+[2026-02-24T07:32:04.068Z] User findById result: true
+[2026-02-24T07:32:04.236Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T07:32:04.236Z] User.findById START id=2
+[2026-02-24T07:32:04.240Z] User.findById QUERY DONE found=true
+[2026-02-24T07:32:28.617Z] User.findById START id=2
+[2026-02-24T07:32:28.618Z] User.findById QUERY DONE found=true
+[2026-02-24T07:37:31.242Z] User.findById START id=2
+[2026-02-24T07:37:31.251Z] User.findById QUERY DONE found=true
+[2026-02-24T07:37:31.263Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T07:37:31.263Z] User.findById START id=2
+[2026-02-24T07:37:31.269Z] User.findById QUERY DONE found=true
+[2026-02-24T07:37:31.276Z] User.findById START id=2
+[2026-02-24T07:37:31.285Z] User.findById QUERY DONE found=true
+[2026-02-24T07:41:10.652Z] getCurrentUser ENTER
+[2026-02-24T07:47:35.283Z] getCurrentUser ENTER
+[2026-02-24T07:47:35.284Z] getCurrentUser ENTER
+[2026-02-24T07:47:35.286Z] JWT verified for userId: 5
+[2026-02-24T07:47:35.286Z] User.findById START id=5
+[2026-02-24T07:47:35.287Z] JWT verified for userId: 5
+[2026-02-24T07:47:35.287Z] User.findById START id=5
+[2026-02-24T07:47:35.291Z] User.findById QUERY DONE found=true
+[2026-02-24T07:47:35.291Z] User findById result: true
+[2026-02-24T07:47:35.292Z] User.findById QUERY DONE found=true
+[2026-02-24T07:47:35.292Z] User findById result: true
+[2026-02-24T07:47:35.621Z] API Profile GET userId=5 role=TRADESPERSON
+[2026-02-24T07:47:35.621Z] User.findById START id=5
+[2026-02-24T07:47:35.622Z] User.findById QUERY DONE found=true
+[2026-02-24T07:49:25.791Z] getCurrentUser ENTER
+[2026-02-24T07:49:25.791Z] getCurrentUser ENTER
+[2026-02-24T07:49:25.792Z] JWT verified for userId: 5
+[2026-02-24T07:49:25.792Z] User.findById START id=5
+[2026-02-24T07:49:25.793Z] JWT verified for userId: 5
+[2026-02-24T07:49:25.793Z] User.findById START id=5
+[2026-02-24T07:49:25.795Z] User.findById QUERY DONE found=true
+[2026-02-24T07:49:25.796Z] User findById result: true
+[2026-02-24T07:49:25.796Z] User.findById QUERY DONE found=true
+[2026-02-24T07:49:25.796Z] User findById result: true
+[2026-02-24T07:49:29.332Z] getCurrentUser ENTER
+[2026-02-24T07:49:29.333Z] getCurrentUser ENTER
+[2026-02-24T07:49:29.336Z] JWT verified for userId: 5
+[2026-02-24T07:49:29.336Z] User.findById START id=5
+[2026-02-24T07:49:29.337Z] JWT verified for userId: 5
+[2026-02-24T07:49:29.337Z] User.findById START id=5
+[2026-02-24T07:49:29.343Z] User.findById QUERY DONE found=true
+[2026-02-24T07:49:29.343Z] User findById result: true
+[2026-02-24T07:49:29.347Z] User.findById QUERY DONE found=true
+[2026-02-24T07:49:29.347Z] User findById result: true
+[2026-02-24T07:49:29.419Z] getCurrentUser ENTER
+[2026-02-24T07:49:29.419Z] JWT verified for userId: 2
+[2026-02-24T07:49:29.419Z] User.findById START id=2
+[2026-02-24T07:49:29.425Z] User.findById QUERY DONE found=true
+[2026-02-24T07:49:29.425Z] User findById result: true
+[2026-02-24T07:49:31.924Z] User.findById START id=2
+[2026-02-24T07:49:31.925Z] User.findById QUERY DONE found=true
+[2026-02-24T07:49:39.723Z] API Profile GET userId=5 role=TRADESPERSON
+[2026-02-24T07:49:39.723Z] User.findById START id=5
+[2026-02-24T07:49:39.724Z] User.findById QUERY DONE found=true
+[2026-02-24T07:49:41.818Z] getCurrentUser ENTER
+[2026-02-24T07:49:41.818Z] getCurrentUser ENTER
+[2026-02-24T07:49:41.819Z] JWT verified for userId: 5
+[2026-02-24T07:49:41.819Z] User.findById START id=5
+[2026-02-24T07:49:41.819Z] JWT verified for userId: 5
+[2026-02-24T07:49:41.819Z] User.findById START id=5
+[2026-02-24T07:49:41.821Z] User.findById QUERY DONE found=true
+[2026-02-24T07:49:41.821Z] User findById result: true
+[2026-02-24T07:49:41.822Z] User.findById QUERY DONE found=true
+[2026-02-24T07:49:41.822Z] User findById result: true
+[2026-02-24T08:48:48.795Z] User.findById START id=2
+[2026-02-24T08:48:48.802Z] User.findById START id=2
+[2026-02-24T08:48:48.805Z] User.findById QUERY DONE found=true
+[2026-02-24T08:48:48.822Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T08:48:48.822Z] User.findById START id=2
+[2026-02-24T08:48:48.848Z] User.findById QUERY DONE found=true
+[2026-02-24T08:48:48.855Z] User.findById QUERY DONE found=true
+[2026-02-24T08:48:48.967Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T08:48:48.967Z] User.findById START id=2
+[2026-02-24T08:48:48.972Z] User.findById QUERY DONE found=true
+[2026-02-24T08:53:18.416Z] getCurrentUser ENTER
+[2026-02-24T08:53:18.418Z] JWT verified for userId: 2
+[2026-02-24T08:53:18.418Z] User.findById START id=2
+[2026-02-24T08:53:18.422Z] User.findById QUERY DONE found=true
+[2026-02-24T08:53:18.422Z] User findById result: true
+[2026-02-24T08:55:09.557Z] getCurrentUser ENTER
+[2026-02-24T08:55:09.558Z] getCurrentUser ENTER
+[2026-02-24T08:55:09.560Z] JWT verified for userId: 6
+[2026-02-24T08:55:09.560Z] User.findById START id=6
+[2026-02-24T08:55:09.561Z] JWT verified for userId: 6
+[2026-02-24T08:55:09.561Z] User.findById START id=6
+[2026-02-24T08:55:09.567Z] User.findById QUERY DONE found=true
+[2026-02-24T08:55:09.567Z] User findById result: true
+[2026-02-24T08:55:09.568Z] User.findById QUERY DONE found=true
+[2026-02-24T08:55:09.568Z] User findById result: true
+[2026-02-24T08:55:09.971Z] API Profile GET userId=6 role=TRADESPERSON
+[2026-02-24T08:55:09.971Z] User.findById START id=6
+[2026-02-24T08:55:09.973Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:05.085Z] getCurrentUser ENTER
+[2026-02-24T09:02:05.085Z] getCurrentUser ENTER
+[2026-02-24T09:02:05.086Z] JWT verified for userId: 6
+[2026-02-24T09:02:05.086Z] User.findById START id=6
+[2026-02-24T09:02:05.086Z] JWT verified for userId: 6
+[2026-02-24T09:02:05.086Z] User.findById START id=6
+[2026-02-24T09:02:05.089Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:05.089Z] User findById result: true
+[2026-02-24T09:02:05.089Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:05.089Z] User findById result: true
+[2026-02-24T09:02:06.514Z] getCurrentUser ENTER
+[2026-02-24T09:02:06.514Z] getCurrentUser ENTER
+[2026-02-24T09:02:06.515Z] JWT verified for userId: 6
+[2026-02-24T09:02:06.515Z] User.findById START id=6
+[2026-02-24T09:02:06.515Z] JWT verified for userId: 6
+[2026-02-24T09:02:06.515Z] User.findById START id=6
+[2026-02-24T09:02:06.517Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:06.517Z] User findById result: true
+[2026-02-24T09:02:06.518Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:06.518Z] User findById result: true
+[2026-02-24T09:02:07.393Z] getCurrentUser ENTER
+[2026-02-24T09:02:07.393Z] getCurrentUser ENTER
+[2026-02-24T09:02:07.394Z] JWT verified for userId: 6
+[2026-02-24T09:02:07.394Z] User.findById START id=6
+[2026-02-24T09:02:07.394Z] JWT verified for userId: 6
+[2026-02-24T09:02:07.394Z] User.findById START id=6
+[2026-02-24T09:02:07.396Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:07.396Z] User findById result: true
+[2026-02-24T09:02:07.397Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:07.397Z] User findById result: true
+[2026-02-24T09:02:08.267Z] getCurrentUser ENTER
+[2026-02-24T09:02:08.268Z] getCurrentUser ENTER
+[2026-02-24T09:02:08.269Z] JWT verified for userId: 6
+[2026-02-24T09:02:08.269Z] User.findById START id=6
+[2026-02-24T09:02:08.269Z] JWT verified for userId: 6
+[2026-02-24T09:02:08.269Z] User.findById START id=6
+[2026-02-24T09:02:08.272Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:08.272Z] User findById result: true
+[2026-02-24T09:02:08.273Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:08.273Z] User findById result: true
+[2026-02-24T09:02:09.491Z] getCurrentUser ENTER
+[2026-02-24T09:02:09.491Z] getCurrentUser ENTER
+[2026-02-24T09:02:09.491Z] JWT verified for userId: 6
+[2026-02-24T09:02:09.491Z] User.findById START id=6
+[2026-02-24T09:02:09.492Z] JWT verified for userId: 6
+[2026-02-24T09:02:09.492Z] User.findById START id=6
+[2026-02-24T09:02:09.494Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:09.494Z] User findById result: true
+[2026-02-24T09:02:09.495Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:09.495Z] User findById result: true
+[2026-02-24T09:02:10.395Z] getCurrentUser ENTER
+[2026-02-24T09:02:10.395Z] getCurrentUser ENTER
+[2026-02-24T09:02:10.396Z] JWT verified for userId: 6
+[2026-02-24T09:02:10.396Z] User.findById START id=6
+[2026-02-24T09:02:10.396Z] JWT verified for userId: 6
+[2026-02-24T09:02:10.396Z] User.findById START id=6
+[2026-02-24T09:02:10.398Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:10.398Z] User findById result: true
+[2026-02-24T09:02:10.399Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:10.399Z] User findById result: true
+[2026-02-24T09:02:11.290Z] getCurrentUser ENTER
+[2026-02-24T09:02:11.290Z] getCurrentUser ENTER
+[2026-02-24T09:02:11.291Z] JWT verified for userId: 6
+[2026-02-24T09:02:11.291Z] User.findById START id=6
+[2026-02-24T09:02:11.291Z] JWT verified for userId: 6
+[2026-02-24T09:02:11.291Z] User.findById START id=6
+[2026-02-24T09:02:11.293Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:11.293Z] User findById result: true
+[2026-02-24T09:02:11.294Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:11.294Z] User findById result: true
+[2026-02-24T09:02:12.548Z] getCurrentUser ENTER
+[2026-02-24T09:02:12.548Z] getCurrentUser ENTER
+[2026-02-24T09:02:12.549Z] JWT verified for userId: 6
+[2026-02-24T09:02:12.549Z] User.findById START id=6
+[2026-02-24T09:02:12.549Z] JWT verified for userId: 6
+[2026-02-24T09:02:12.549Z] User.findById START id=6
+[2026-02-24T09:02:12.551Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:12.551Z] User findById result: true
+[2026-02-24T09:02:12.551Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:12.551Z] User findById result: true
+[2026-02-24T09:02:13.364Z] getCurrentUser ENTER
+[2026-02-24T09:02:13.364Z] getCurrentUser ENTER
+[2026-02-24T09:02:13.364Z] JWT verified for userId: 6
+[2026-02-24T09:02:13.364Z] User.findById START id=6
+[2026-02-24T09:02:13.365Z] JWT verified for userId: 6
+[2026-02-24T09:02:13.365Z] User.findById START id=6
+[2026-02-24T09:02:13.366Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:13.366Z] User findById result: true
+[2026-02-24T09:02:13.367Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:13.367Z] User findById result: true
+[2026-02-24T09:02:14.208Z] getCurrentUser ENTER
+[2026-02-24T09:02:14.209Z] getCurrentUser ENTER
+[2026-02-24T09:02:14.209Z] JWT verified for userId: 6
+[2026-02-24T09:02:14.209Z] User.findById START id=6
+[2026-02-24T09:02:14.209Z] JWT verified for userId: 6
+[2026-02-24T09:02:14.209Z] User.findById START id=6
+[2026-02-24T09:02:14.211Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:14.211Z] User findById result: true
+[2026-02-24T09:02:14.212Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:14.212Z] User findById result: true
+[2026-02-24T09:02:15.011Z] getCurrentUser ENTER
+[2026-02-24T09:02:15.011Z] getCurrentUser ENTER
+[2026-02-24T09:02:15.011Z] JWT verified for userId: 6
+[2026-02-24T09:02:15.011Z] User.findById START id=6
+[2026-02-24T09:02:15.012Z] JWT verified for userId: 6
+[2026-02-24T09:02:15.012Z] User.findById START id=6
+[2026-02-24T09:02:15.014Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:15.014Z] User findById result: true
+[2026-02-24T09:02:15.015Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:15.015Z] User findById result: true
+[2026-02-24T09:02:15.795Z] getCurrentUser ENTER
+[2026-02-24T09:02:15.795Z] getCurrentUser ENTER
+[2026-02-24T09:02:15.795Z] JWT verified for userId: 6
+[2026-02-24T09:02:15.795Z] User.findById START id=6
+[2026-02-24T09:02:15.795Z] JWT verified for userId: 6
+[2026-02-24T09:02:15.795Z] User.findById START id=6
+[2026-02-24T09:02:15.797Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:15.797Z] User findById result: true
+[2026-02-24T09:02:15.797Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:15.798Z] User findById result: true
+[2026-02-24T09:02:16.972Z] getCurrentUser ENTER
+[2026-02-24T09:02:16.972Z] getCurrentUser ENTER
+[2026-02-24T09:02:16.973Z] JWT verified for userId: 6
+[2026-02-24T09:02:16.973Z] User.findById START id=6
+[2026-02-24T09:02:16.973Z] JWT verified for userId: 6
+[2026-02-24T09:02:16.973Z] User.findById START id=6
+[2026-02-24T09:02:16.975Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:16.975Z] User findById result: true
+[2026-02-24T09:02:16.975Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:16.975Z] User findById result: true
+[2026-02-24T09:02:17.716Z] getCurrentUser ENTER
+[2026-02-24T09:02:17.717Z] getCurrentUser ENTER
+[2026-02-24T09:02:17.717Z] JWT verified for userId: 6
+[2026-02-24T09:02:17.717Z] User.findById START id=6
+[2026-02-24T09:02:17.718Z] JWT verified for userId: 6
+[2026-02-24T09:02:17.718Z] User.findById START id=6
+[2026-02-24T09:02:17.719Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:17.719Z] User findById result: true
+[2026-02-24T09:02:17.720Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:17.720Z] User findById result: true
+[2026-02-24T09:02:18.401Z] getCurrentUser ENTER
+[2026-02-24T09:02:18.401Z] getCurrentUser ENTER
+[2026-02-24T09:02:18.401Z] JWT verified for userId: 6
+[2026-02-24T09:02:18.401Z] User.findById START id=6
+[2026-02-24T09:02:18.402Z] JWT verified for userId: 6
+[2026-02-24T09:02:18.402Z] User.findById START id=6
+[2026-02-24T09:02:18.403Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:18.403Z] User findById result: true
+[2026-02-24T09:02:18.404Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:18.404Z] User findById result: true
+[2026-02-24T09:02:19.273Z] getCurrentUser ENTER
+[2026-02-24T09:02:19.273Z] getCurrentUser ENTER
+[2026-02-24T09:02:19.274Z] JWT verified for userId: 6
+[2026-02-24T09:02:19.274Z] User.findById START id=6
+[2026-02-24T09:02:19.274Z] JWT verified for userId: 6
+[2026-02-24T09:02:19.274Z] User.findById START id=6
+[2026-02-24T09:02:19.276Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:19.276Z] User findById result: true
+[2026-02-24T09:02:19.276Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:19.276Z] User findById result: true
+[2026-02-24T09:02:20.054Z] getCurrentUser ENTER
+[2026-02-24T09:02:20.054Z] getCurrentUser ENTER
+[2026-02-24T09:02:20.055Z] JWT verified for userId: 6
+[2026-02-24T09:02:20.055Z] User.findById START id=6
+[2026-02-24T09:02:20.055Z] JWT verified for userId: 6
+[2026-02-24T09:02:20.055Z] User.findById START id=6
+[2026-02-24T09:02:20.058Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:20.058Z] User findById result: true
+[2026-02-24T09:02:20.058Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:20.058Z] User findById result: true
+[2026-02-24T09:02:20.676Z] getCurrentUser ENTER
+[2026-02-24T09:02:20.676Z] getCurrentUser ENTER
+[2026-02-24T09:02:20.677Z] JWT verified for userId: 6
+[2026-02-24T09:02:20.677Z] User.findById START id=6
+[2026-02-24T09:02:20.677Z] JWT verified for userId: 6
+[2026-02-24T09:02:20.677Z] User.findById START id=6
+[2026-02-24T09:02:20.680Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:20.680Z] User findById result: true
+[2026-02-24T09:02:20.681Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:20.681Z] User findById result: true
+[2026-02-24T09:02:21.346Z] getCurrentUser ENTER
+[2026-02-24T09:02:21.346Z] getCurrentUser ENTER
+[2026-02-24T09:02:21.346Z] JWT verified for userId: 6
+[2026-02-24T09:02:21.347Z] User.findById START id=6
+[2026-02-24T09:02:21.347Z] JWT verified for userId: 6
+[2026-02-24T09:02:21.347Z] User.findById START id=6
+[2026-02-24T09:02:21.350Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:21.350Z] User findById result: true
+[2026-02-24T09:02:21.350Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:21.351Z] User findById result: true
+[2026-02-24T09:02:21.995Z] getCurrentUser ENTER
+[2026-02-24T09:02:21.995Z] getCurrentUser ENTER
+[2026-02-24T09:02:21.996Z] JWT verified for userId: 6
+[2026-02-24T09:02:21.996Z] User.findById START id=6
+[2026-02-24T09:02:21.996Z] JWT verified for userId: 6
+[2026-02-24T09:02:21.996Z] User.findById START id=6
+[2026-02-24T09:02:21.999Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:21.999Z] User findById result: true
+[2026-02-24T09:02:22.000Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:22.000Z] User findById result: true
+[2026-02-24T09:02:22.589Z] getCurrentUser ENTER
+[2026-02-24T09:02:22.590Z] getCurrentUser ENTER
+[2026-02-24T09:02:22.590Z] JWT verified for userId: 6
+[2026-02-24T09:02:22.590Z] User.findById START id=6
+[2026-02-24T09:02:22.591Z] JWT verified for userId: 6
+[2026-02-24T09:02:22.591Z] User.findById START id=6
+[2026-02-24T09:02:22.594Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:22.594Z] User findById result: true
+[2026-02-24T09:02:22.595Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:22.595Z] User findById result: true
+[2026-02-24T09:02:23.450Z] getCurrentUser ENTER
+[2026-02-24T09:02:23.450Z] getCurrentUser ENTER
+[2026-02-24T09:02:23.451Z] JWT verified for userId: 6
+[2026-02-24T09:02:23.451Z] User.findById START id=6
+[2026-02-24T09:02:23.451Z] JWT verified for userId: 6
+[2026-02-24T09:02:23.451Z] User.findById START id=6
+[2026-02-24T09:02:23.453Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:23.453Z] User findById result: true
+[2026-02-24T09:02:23.454Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:23.454Z] User findById result: true
+[2026-02-24T09:02:23.876Z] getCurrentUser ENTER
+[2026-02-24T09:02:23.877Z] getCurrentUser ENTER
+[2026-02-24T09:02:23.877Z] JWT verified for userId: 6
+[2026-02-24T09:02:23.877Z] User.findById START id=6
+[2026-02-24T09:02:23.878Z] JWT verified for userId: 6
+[2026-02-24T09:02:23.878Z] User.findById START id=6
+[2026-02-24T09:02:23.880Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:23.880Z] User findById result: true
+[2026-02-24T09:02:23.880Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:23.880Z] User findById result: true
+[2026-02-24T09:02:24.521Z] getCurrentUser ENTER
+[2026-02-24T09:02:24.522Z] getCurrentUser ENTER
+[2026-02-24T09:02:24.522Z] JWT verified for userId: 6
+[2026-02-24T09:02:24.522Z] User.findById START id=6
+[2026-02-24T09:02:24.523Z] JWT verified for userId: 6
+[2026-02-24T09:02:24.523Z] User.findById START id=6
+[2026-02-24T09:02:24.524Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:24.525Z] User findById result: true
+[2026-02-24T09:02:24.525Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:24.525Z] User findById result: true
+[2026-02-24T09:02:25.154Z] getCurrentUser ENTER
+[2026-02-24T09:02:25.154Z] getCurrentUser ENTER
+[2026-02-24T09:02:25.155Z] JWT verified for userId: 6
+[2026-02-24T09:02:25.155Z] User.findById START id=6
+[2026-02-24T09:02:25.155Z] JWT verified for userId: 6
+[2026-02-24T09:02:25.155Z] User.findById START id=6
+[2026-02-24T09:02:25.156Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:25.156Z] User findById result: true
+[2026-02-24T09:02:25.157Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:25.157Z] User findById result: true
+[2026-02-24T09:02:26.629Z] getCurrentUser ENTER
+[2026-02-24T09:02:26.629Z] getCurrentUser ENTER
+[2026-02-24T09:02:26.630Z] JWT verified for userId: 6
+[2026-02-24T09:02:26.630Z] User.findById START id=6
+[2026-02-24T09:02:26.630Z] JWT verified for userId: 6
+[2026-02-24T09:02:26.630Z] User.findById START id=6
+[2026-02-24T09:02:26.632Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:26.632Z] User findById result: true
+[2026-02-24T09:02:26.632Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:26.632Z] User findById result: true
+[2026-02-24T09:02:27.129Z] getCurrentUser ENTER
+[2026-02-24T09:02:27.129Z] getCurrentUser ENTER
+[2026-02-24T09:02:27.129Z] JWT verified for userId: 6
+[2026-02-24T09:02:27.129Z] User.findById START id=6
+[2026-02-24T09:02:27.129Z] JWT verified for userId: 6
+[2026-02-24T09:02:27.129Z] User.findById START id=6
+[2026-02-24T09:02:27.131Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:27.131Z] User findById result: true
+[2026-02-24T09:02:27.132Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:27.132Z] User findById result: true
+[2026-02-24T09:02:27.779Z] getCurrentUser ENTER
+[2026-02-24T09:02:27.779Z] getCurrentUser ENTER
+[2026-02-24T09:02:27.780Z] JWT verified for userId: 6
+[2026-02-24T09:02:27.780Z] User.findById START id=6
+[2026-02-24T09:02:27.780Z] JWT verified for userId: 6
+[2026-02-24T09:02:27.780Z] User.findById START id=6
+[2026-02-24T09:02:27.782Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:27.782Z] User findById result: true
+[2026-02-24T09:02:27.783Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:27.783Z] User findById result: true
+[2026-02-24T09:02:29.067Z] getCurrentUser ENTER
+[2026-02-24T09:02:29.067Z] getCurrentUser ENTER
+[2026-02-24T09:02:29.068Z] JWT verified for userId: 6
+[2026-02-24T09:02:29.068Z] User.findById START id=6
+[2026-02-24T09:02:29.068Z] JWT verified for userId: 6
+[2026-02-24T09:02:29.068Z] User.findById START id=6
+[2026-02-24T09:02:29.070Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:29.070Z] User findById result: true
+[2026-02-24T09:02:29.071Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:29.071Z] User findById result: true
+[2026-02-24T09:02:29.877Z] getCurrentUser ENTER
+[2026-02-24T09:02:29.877Z] getCurrentUser ENTER
+[2026-02-24T09:02:29.877Z] JWT verified for userId: 6
+[2026-02-24T09:02:29.877Z] User.findById START id=6
+[2026-02-24T09:02:29.877Z] JWT verified for userId: 6
+[2026-02-24T09:02:29.877Z] User.findById START id=6
+[2026-02-24T09:02:29.879Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:29.879Z] User findById result: true
+[2026-02-24T09:02:29.879Z] User.findById QUERY DONE found=true
+[2026-02-24T09:02:29.879Z] User findById result: true
+[2026-02-24T09:10:12.166Z] getCurrentUser ENTER
+[2026-02-24T09:10:12.167Z] getCurrentUser ENTER
+[2026-02-24T09:10:12.172Z] JWT verified for userId: 6
+[2026-02-24T09:10:12.172Z] User.findById START id=6
+[2026-02-24T09:10:12.174Z] JWT verified for userId: 6
+[2026-02-24T09:10:12.174Z] User.findById START id=6
+[2026-02-24T09:10:12.198Z] User.findById QUERY DONE found=true
+[2026-02-24T09:10:12.199Z] User findById result: true
+[2026-02-24T09:10:12.200Z] User.findById QUERY DONE found=true
+[2026-02-24T09:10:12.200Z] User findById result: true
+[2026-02-24T09:10:13.106Z] getCurrentUser ENTER
+[2026-02-24T09:10:13.106Z] getCurrentUser ENTER
+[2026-02-24T09:10:13.108Z] JWT verified for userId: 6
+[2026-02-24T09:10:13.108Z] User.findById START id=6
+[2026-02-24T09:10:13.108Z] JWT verified for userId: 6
+[2026-02-24T09:10:13.108Z] User.findById START id=6
+[2026-02-24T09:10:13.112Z] User.findById QUERY DONE found=true
+[2026-02-24T09:10:13.112Z] User findById result: true
+[2026-02-24T09:10:13.113Z] User.findById QUERY DONE found=true
+[2026-02-24T09:10:13.113Z] User findById result: true
+[2026-02-24T09:10:13.739Z] getCurrentUser ENTER
+[2026-02-24T09:10:13.740Z] getCurrentUser ENTER
+[2026-02-24T09:10:13.740Z] JWT verified for userId: 6
+[2026-02-24T09:10:13.740Z] User.findById START id=6
+[2026-02-24T09:10:13.741Z] JWT verified for userId: 6
+[2026-02-24T09:10:13.741Z] User.findById START id=6
+[2026-02-24T09:10:13.744Z] User.findById QUERY DONE found=true
+[2026-02-24T09:10:13.744Z] User findById result: true
+[2026-02-24T09:10:13.744Z] User.findById QUERY DONE found=true
+[2026-02-24T09:10:13.744Z] User findById result: true
+[2026-02-24T09:10:14.260Z] getCurrentUser ENTER
+[2026-02-24T09:10:14.260Z] getCurrentUser ENTER
+[2026-02-24T09:10:14.261Z] JWT verified for userId: 6
+[2026-02-24T09:10:14.261Z] User.findById START id=6
+[2026-02-24T09:10:14.261Z] JWT verified for userId: 6
+[2026-02-24T09:10:14.261Z] User.findById START id=6
+[2026-02-24T09:10:14.264Z] User.findById QUERY DONE found=true
+[2026-02-24T09:10:14.264Z] User findById result: true
+[2026-02-24T09:10:14.264Z] User.findById QUERY DONE found=true
+[2026-02-24T09:10:14.265Z] User findById result: true
+[2026-02-24T09:10:15.592Z] getCurrentUser ENTER
+[2026-02-24T09:10:15.593Z] getCurrentUser ENTER
+[2026-02-24T09:10:15.593Z] JWT verified for userId: 6
+[2026-02-24T09:10:15.594Z] User.findById START id=6
+[2026-02-24T09:10:15.594Z] JWT verified for userId: 6
+[2026-02-24T09:10:15.594Z] User.findById START id=6
+[2026-02-24T09:10:15.597Z] User.findById QUERY DONE found=true
+[2026-02-24T09:10:15.597Z] User findById result: true
+[2026-02-24T09:10:15.598Z] User.findById QUERY DONE found=true
+[2026-02-24T09:10:15.598Z] User findById result: true
+[2026-02-24T09:10:17.076Z] getCurrentUser ENTER
+[2026-02-24T09:10:17.076Z] getCurrentUser ENTER
+[2026-02-24T09:10:17.077Z] JWT verified for userId: 6
+[2026-02-24T09:10:17.077Z] User.findById START id=6
+[2026-02-24T09:10:17.077Z] JWT verified for userId: 6
+[2026-02-24T09:10:17.078Z] User.findById START id=6
+[2026-02-24T09:10:17.081Z] User.findById QUERY DONE found=true
+[2026-02-24T09:10:17.081Z] User findById result: true
+[2026-02-24T09:10:17.082Z] User.findById QUERY DONE found=true
+[2026-02-24T09:10:17.082Z] User findById result: true
+[2026-02-24T09:18:00.254Z] getCurrentUser ENTER
+[2026-02-24T09:18:00.259Z] JWT verified for userId: 2
+[2026-02-24T09:18:00.259Z] User.findById START id=2
+[2026-02-24T09:18:00.288Z] User.findById QUERY DONE found=true
+[2026-02-24T09:18:00.288Z] User findById result: true
+[2026-02-24T09:18:00.548Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T09:18:00.548Z] User.findById START id=2
+[2026-02-24T09:18:00.563Z] User.findById QUERY DONE found=true
+[2026-02-24T09:43:30.295Z] API Profile GET userId=6 role=TRADESPERSON
+[2026-02-24T09:43:30.295Z] User.findById START id=6
+[2026-02-24T09:43:30.296Z] User.findById QUERY DONE found=true
+[2026-02-24T09:44:08.488Z] getCurrentUser ENTER
+[2026-02-24T09:44:08.489Z] getCurrentUser ENTER
+[2026-02-24T09:44:08.490Z] JWT verified for userId: 6
+[2026-02-24T09:44:08.490Z] User.findById START id=6
+[2026-02-24T09:44:08.490Z] JWT verified for userId: 6
+[2026-02-24T09:44:08.490Z] User.findById START id=6
+[2026-02-24T09:44:08.492Z] User.findById QUERY DONE found=true
+[2026-02-24T09:44:08.492Z] User findById result: true
+[2026-02-24T09:44:08.494Z] User.findById QUERY DONE found=true
+[2026-02-24T09:44:08.494Z] User findById result: true
+[2026-02-24T09:44:13.182Z] getCurrentUser ENTER
+[2026-02-24T09:44:13.182Z] getCurrentUser ENTER
+[2026-02-24T09:44:13.182Z] JWT verified for userId: 6
+[2026-02-24T09:44:13.183Z] User.findById START id=6
+[2026-02-24T09:44:13.183Z] JWT verified for userId: 6
+[2026-02-24T09:44:13.183Z] User.findById START id=6
+[2026-02-24T09:44:13.185Z] User.findById QUERY DONE found=true
+[2026-02-24T09:44:13.185Z] User findById result: true
+[2026-02-24T09:44:13.185Z] User.findById QUERY DONE found=true
+[2026-02-24T09:44:13.185Z] User findById result: true
+[2026-02-24T10:08:02.273Z] API Profile GET userId=14 role=TRADESPERSON
+[2026-02-24T10:08:02.273Z] User.findById START id=14
+[2026-02-24T10:08:02.283Z] User.findById START id=14
+[2026-02-24T10:08:02.288Z] User.findById START id=14
+[2026-02-24T10:08:02.318Z] User.findById QUERY DONE found=false
+[2026-02-24T10:08:02.320Z] User.findById QUERY DONE found=false
+[2026-02-24T10:08:02.321Z] User.findById QUERY DONE found=false
+[2026-02-24T10:08:02.425Z] API Profile GET userId=14 role=TRADESPERSON
+[2026-02-24T10:08:02.426Z] User.findById START id=14
+[2026-02-24T10:08:02.430Z] User.findById QUERY DONE found=false
+[2026-02-24T10:08:04.299Z] API Profile GET userId=14 role=TRADESPERSON
+[2026-02-24T10:08:04.299Z] User.findById START id=14
+[2026-02-24T10:08:04.300Z] User.findById QUERY DONE found=false
+[2026-02-24T10:10:49.626Z] getCurrentUser ENTER
+[2026-02-24T10:10:49.626Z] getCurrentUser ENTER
+[2026-02-24T10:10:49.627Z] JWT verified for userId: 7
+[2026-02-24T10:10:49.627Z] User.findById START id=7
+[2026-02-24T10:10:49.627Z] JWT verified for userId: 7
+[2026-02-24T10:10:49.627Z] User.findById START id=7
+[2026-02-24T10:10:49.631Z] User.findById QUERY DONE found=true
+[2026-02-24T10:10:49.631Z] User findById result: true
+[2026-02-24T10:10:49.631Z] User.findById QUERY DONE found=true
+[2026-02-24T10:10:49.631Z] User findById result: true
+[2026-02-24T10:10:49.910Z] API Profile GET userId=7 role=TRADESPERSON
+[2026-02-24T10:10:49.910Z] User.findById START id=7
+[2026-02-24T10:10:49.912Z] User.findById QUERY DONE found=true
+[2026-02-24T10:11:10.913Z] User.findById START id=2
+[2026-02-24T10:11:10.916Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T10:11:10.916Z] User.findById START id=2
+[2026-02-24T10:11:10.918Z] User.findById START id=2
+[2026-02-24T10:11:10.923Z] User.findById QUERY DONE found=true
+[2026-02-24T10:11:10.923Z] User.findById QUERY DONE found=true
+[2026-02-24T10:11:10.924Z] User.findById QUERY DONE found=true
+[2026-02-24T10:11:13.057Z] getCurrentUser ENTER
+[2026-02-24T10:11:13.058Z] JWT verified for userId: 2
+[2026-02-24T10:11:13.058Z] User.findById START id=2
+[2026-02-24T10:11:13.061Z] User.findById QUERY DONE found=true
+[2026-02-24T10:11:13.061Z] User findById result: true
+[2026-02-24T10:36:08.968Z] User.findById START id=2
+[2026-02-24T10:36:08.971Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:08.976Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T10:36:08.976Z] User.findById START id=2
+[2026-02-24T10:36:08.981Z] User.findById START id=2
+[2026-02-24T10:36:08.982Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:08.986Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:09.105Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T10:36:09.105Z] User.findById START id=2
+[2026-02-24T10:36:09.106Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:14.201Z] getCurrentUser ENTER
+[2026-02-24T10:36:14.203Z] JWT verified for userId: 2
+[2026-02-24T10:36:14.203Z] User.findById START id=2
+[2026-02-24T10:36:14.205Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:14.205Z] User findById result: true
+[2026-02-24T10:36:26.229Z] User.findById START id=2
+[2026-02-24T10:36:26.231Z] User.findById START id=2
+[2026-02-24T10:36:26.235Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:26.236Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:26.247Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T10:36:26.247Z] User.findById START id=2
+[2026-02-24T10:36:26.250Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:34.597Z] API Profile GET userId=6 role=TRADESPERSON
+[2026-02-24T10:36:34.597Z] User.findById START id=6
+[2026-02-24T10:36:34.603Z] User.findById START id=6
+[2026-02-24T10:36:34.604Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:34.608Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:34.615Z] User.findById START id=6
+[2026-02-24T10:36:34.622Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:34.708Z] API Profile GET userId=6 role=TRADESPERSON
+[2026-02-24T10:36:34.708Z] User.findById START id=6
+[2026-02-24T10:36:34.709Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:34.738Z] getCurrentUser ENTER
+[2026-02-24T10:36:34.738Z] getCurrentUser ENTER
+[2026-02-24T10:36:34.739Z] JWT verified for userId: 6
+[2026-02-24T10:36:34.739Z] User.findById START id=6
+[2026-02-24T10:36:34.739Z] JWT verified for userId: 6
+[2026-02-24T10:36:34.739Z] User.findById START id=6
+[2026-02-24T10:36:34.742Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:34.742Z] User findById result: true
+[2026-02-24T10:36:34.743Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:34.743Z] User findById result: true
+[2026-02-24T10:36:37.451Z] getCurrentUser ENTER
+[2026-02-24T10:36:37.451Z] getCurrentUser ENTER
+[2026-02-24T10:36:37.452Z] JWT verified for userId: 6
+[2026-02-24T10:36:37.452Z] User.findById START id=6
+[2026-02-24T10:36:37.452Z] JWT verified for userId: 6
+[2026-02-24T10:36:37.452Z] User.findById START id=6
+[2026-02-24T10:36:37.454Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:37.455Z] User findById result: true
+[2026-02-24T10:36:37.455Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:37.455Z] User findById result: true
+[2026-02-24T10:36:39.424Z] getCurrentUser ENTER
+[2026-02-24T10:36:39.424Z] getCurrentUser ENTER
+[2026-02-24T10:36:39.425Z] JWT verified for userId: 6
+[2026-02-24T10:36:39.425Z] User.findById START id=6
+[2026-02-24T10:36:39.425Z] JWT verified for userId: 6
+[2026-02-24T10:36:39.425Z] User.findById START id=6
+[2026-02-24T10:36:39.427Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:39.427Z] User findById result: true
+[2026-02-24T10:36:39.427Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:39.427Z] User findById result: true
+[2026-02-24T10:36:40.462Z] getCurrentUser ENTER
+[2026-02-24T10:36:40.462Z] getCurrentUser ENTER
+[2026-02-24T10:36:40.463Z] JWT verified for userId: 6
+[2026-02-24T10:36:40.463Z] User.findById START id=6
+[2026-02-24T10:36:40.463Z] JWT verified for userId: 6
+[2026-02-24T10:36:40.463Z] User.findById START id=6
+[2026-02-24T10:36:40.465Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:40.465Z] User findById result: true
+[2026-02-24T10:36:40.466Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:40.466Z] User findById result: true
+[2026-02-24T10:36:42.251Z] API Profile GET userId=6 role=TRADESPERSON
+[2026-02-24T10:36:42.251Z] User.findById START id=6
+[2026-02-24T10:36:42.253Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:46.690Z] API Profile GET userId=6 role=TRADESPERSON
+[2026-02-24T10:36:46.690Z] User.findById START id=6
+[2026-02-24T10:36:46.691Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:46.872Z] API Profile GET userId=6 role=TRADESPERSON
+[2026-02-24T10:36:46.872Z] User.findById START id=6
+[2026-02-24T10:36:46.873Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:47.069Z] API Profile GET userId=6 role=TRADESPERSON
+[2026-02-24T10:36:47.070Z] User.findById START id=6
+[2026-02-24T10:36:47.072Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:50.900Z] API Profile GET userId=6 role=TRADESPERSON
+[2026-02-24T10:36:50.900Z] User.findById START id=6
+[2026-02-24T10:36:50.901Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:51.685Z] API Profile GET userId=6 role=TRADESPERSON
+[2026-02-24T10:36:51.686Z] User.findById START id=6
+[2026-02-24T10:36:51.686Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:51.897Z] API Profile GET userId=6 role=TRADESPERSON
+[2026-02-24T10:36:51.897Z] User.findById START id=6
+[2026-02-24T10:36:51.899Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:52.084Z] API Profile GET userId=6 role=TRADESPERSON
+[2026-02-24T10:36:52.084Z] User.findById START id=6
+[2026-02-24T10:36:52.085Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:53.815Z] API Profile GET userId=6 role=TRADESPERSON
+[2026-02-24T10:36:53.815Z] User.findById START id=6
+[2026-02-24T10:36:53.817Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:54.041Z] API Profile GET userId=6 role=TRADESPERSON
+[2026-02-24T10:36:54.042Z] User.findById START id=6
+[2026-02-24T10:36:54.043Z] User.findById QUERY DONE found=true
+[2026-02-24T10:36:54.238Z] API Profile GET userId=6 role=TRADESPERSON
+[2026-02-24T10:36:54.238Z] User.findById START id=6
+[2026-02-24T10:36:54.239Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:09.307Z] API Profile GET userId=6 role=TRADESPERSON
+[2026-02-24T10:37:09.307Z] User.findById START id=6
+[2026-02-24T10:37:09.310Z] User.findById START id=6
+[2026-02-24T10:37:09.311Z] User.findById START id=6
+[2026-02-24T10:37:09.313Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:09.314Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:09.314Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:11.458Z] API Profile GET userId=6 role=TRADESPERSON
+[2026-02-24T10:37:11.458Z] User.findById START id=6
+[2026-02-24T10:37:11.460Z] User.findById START id=6
+[2026-02-24T10:37:11.462Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:11.463Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:11.468Z] User.findById START id=6
+[2026-02-24T10:37:11.469Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:11.562Z] API Profile GET userId=6 role=TRADESPERSON
+[2026-02-24T10:37:11.563Z] User.findById START id=6
+[2026-02-24T10:37:11.566Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:11.578Z] getCurrentUser ENTER
+[2026-02-24T10:37:11.578Z] getCurrentUser ENTER
+[2026-02-24T10:37:11.579Z] JWT verified for userId: 6
+[2026-02-24T10:37:11.579Z] User.findById START id=6
+[2026-02-24T10:37:11.579Z] JWT verified for userId: 6
+[2026-02-24T10:37:11.579Z] User.findById START id=6
+[2026-02-24T10:37:11.581Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:11.581Z] User findById result: true
+[2026-02-24T10:37:11.582Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:11.582Z] User findById result: true
+[2026-02-24T10:37:15.320Z] User.findById START id=6
+[2026-02-24T10:37:15.321Z] API Profile GET userId=6 role=TRADESPERSON
+[2026-02-24T10:37:15.321Z] User.findById START id=6
+[2026-02-24T10:37:15.324Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:15.324Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:15.333Z] User.findById START id=6
+[2026-02-24T10:37:15.336Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:15.426Z] API Profile GET userId=6 role=TRADESPERSON
+[2026-02-24T10:37:15.426Z] User.findById START id=6
+[2026-02-24T10:37:15.427Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:15.450Z] getCurrentUser ENTER
+[2026-02-24T10:37:15.450Z] getCurrentUser ENTER
+[2026-02-24T10:37:15.451Z] JWT verified for userId: 6
+[2026-02-24T10:37:15.451Z] User.findById START id=6
+[2026-02-24T10:37:15.451Z] JWT verified for userId: 6
+[2026-02-24T10:37:15.451Z] User.findById START id=6
+[2026-02-24T10:37:15.454Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:15.454Z] User findById result: true
+[2026-02-24T10:37:15.454Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:15.454Z] User findById result: true
+[2026-02-24T10:37:18.142Z] getCurrentUser ENTER
+[2026-02-24T10:37:18.142Z] getCurrentUser ENTER
+[2026-02-24T10:37:18.142Z] JWT verified for userId: 6
+[2026-02-24T10:37:18.142Z] User.findById START id=6
+[2026-02-24T10:37:18.142Z] JWT verified for userId: 6
+[2026-02-24T10:37:18.142Z] User.findById START id=6
+[2026-02-24T10:37:18.144Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:18.145Z] User findById result: true
+[2026-02-24T10:37:18.146Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:18.146Z] User findById result: true
+[2026-02-24T10:37:19.515Z] getCurrentUser ENTER
+[2026-02-24T10:37:19.515Z] getCurrentUser ENTER
+[2026-02-24T10:37:19.516Z] JWT verified for userId: 6
+[2026-02-24T10:37:19.516Z] User.findById START id=6
+[2026-02-24T10:37:19.516Z] JWT verified for userId: 6
+[2026-02-24T10:37:19.516Z] User.findById START id=6
+[2026-02-24T10:37:19.519Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:19.519Z] User findById result: true
+[2026-02-24T10:37:19.521Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:19.521Z] User findById result: true
+[2026-02-24T10:37:20.158Z] getCurrentUser ENTER
+[2026-02-24T10:37:20.159Z] getCurrentUser ENTER
+[2026-02-24T10:37:20.159Z] JWT verified for userId: 6
+[2026-02-24T10:37:20.159Z] User.findById START id=6
+[2026-02-24T10:37:20.159Z] JWT verified for userId: 6
+[2026-02-24T10:37:20.160Z] User.findById START id=6
+[2026-02-24T10:37:20.161Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:20.161Z] User findById result: true
+[2026-02-24T10:37:20.163Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:20.163Z] User findById result: true
+[2026-02-24T10:37:20.689Z] getCurrentUser ENTER
+[2026-02-24T10:37:20.689Z] getCurrentUser ENTER
+[2026-02-24T10:37:20.690Z] JWT verified for userId: 6
+[2026-02-24T10:37:20.690Z] User.findById START id=6
+[2026-02-24T10:37:20.690Z] JWT verified for userId: 6
+[2026-02-24T10:37:20.690Z] User.findById START id=6
+[2026-02-24T10:37:20.692Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:20.692Z] User findById result: true
+[2026-02-24T10:37:20.694Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:20.694Z] User findById result: true
+[2026-02-24T10:37:21.196Z] getCurrentUser ENTER
+[2026-02-24T10:37:21.196Z] getCurrentUser ENTER
+[2026-02-24T10:37:21.197Z] JWT verified for userId: 6
+[2026-02-24T10:37:21.197Z] User.findById START id=6
+[2026-02-24T10:37:21.197Z] JWT verified for userId: 6
+[2026-02-24T10:37:21.197Z] User.findById START id=6
+[2026-02-24T10:37:21.200Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:21.200Z] User findById result: true
+[2026-02-24T10:37:21.202Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:21.202Z] User findById result: true
+[2026-02-24T10:37:21.822Z] getCurrentUser ENTER
+[2026-02-24T10:37:21.822Z] getCurrentUser ENTER
+[2026-02-24T10:37:21.823Z] JWT verified for userId: 6
+[2026-02-24T10:37:21.823Z] User.findById START id=6
+[2026-02-24T10:37:21.823Z] JWT verified for userId: 6
+[2026-02-24T10:37:21.823Z] User.findById START id=6
+[2026-02-24T10:37:21.825Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:21.825Z] User findById result: true
+[2026-02-24T10:37:21.826Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:21.827Z] User findById result: true
+[2026-02-24T10:37:22.335Z] getCurrentUser ENTER
+[2026-02-24T10:37:22.336Z] getCurrentUser ENTER
+[2026-02-24T10:37:22.336Z] JWT verified for userId: 6
+[2026-02-24T10:37:22.336Z] User.findById START id=6
+[2026-02-24T10:37:22.336Z] JWT verified for userId: 6
+[2026-02-24T10:37:22.336Z] User.findById START id=6
+[2026-02-24T10:37:22.338Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:22.338Z] User findById result: true
+[2026-02-24T10:37:22.339Z] User.findById QUERY DONE found=true
+[2026-02-24T10:37:22.339Z] User findById result: true
+[2026-02-24T10:37:27.046Z] API Profile GET userId=6 role=TRADESPERSON
+[2026-02-24T10:37:27.046Z] User.findById START id=6
+[2026-02-24T10:37:27.048Z] User.findById QUERY DONE found=true
+[2026-02-24T10:43:05.810Z] API Profile GET userId=7 role=TRADESPERSON
+[2026-02-24T10:43:05.811Z] User.findById START id=7
+[2026-02-24T10:43:05.813Z] User.findById QUERY DONE found=true
+[2026-02-24T11:11:08.379Z] getCurrentUser ENTER
+[2026-02-24T11:11:08.380Z] JWT verified for userId: 2
+[2026-02-24T11:11:08.380Z] User.findById START id=2
+[2026-02-24T11:11:08.383Z] User.findById QUERY DONE found=true
+[2026-02-24T11:11:08.383Z] User findById result: true
+[2026-02-24T11:11:09.200Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T11:11:09.200Z] User.findById START id=2
+[2026-02-24T11:11:09.201Z] User.findById QUERY DONE found=true
+[2026-02-24T11:11:15.612Z] getCurrentUser ENTER
+[2026-02-24T11:11:15.613Z] JWT verified for userId: 2
+[2026-02-24T11:11:15.613Z] User.findById START id=2
+[2026-02-24T11:11:15.618Z] User.findById QUERY DONE found=true
+[2026-02-24T11:11:15.618Z] User findById result: true
+[2026-02-24T11:11:16.485Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T11:11:16.485Z] User.findById START id=2
+[2026-02-24T11:11:16.486Z] User.findById QUERY DONE found=true
+[2026-02-24T11:11:17.875Z] User.findById START id=2
+[2026-02-24T11:11:17.876Z] User.findById QUERY DONE found=true
+[2026-02-24T11:32:13.271Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T11:32:13.271Z] User.findById START id=2
+[2026-02-24T11:32:13.273Z] User.findById START id=2
+[2026-02-24T11:32:13.277Z] User.findById QUERY DONE found=true
+[2026-02-24T11:32:13.283Z] User.findById QUERY DONE found=true
+[2026-02-24T11:32:13.373Z] User.findById START id=2
+[2026-02-24T11:32:13.376Z] User.findById QUERY DONE found=true
+[2026-02-24T11:32:19.496Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T11:32:19.496Z] User.findById START id=2
+[2026-02-24T11:32:19.503Z] User.findById QUERY DONE found=true
+[2026-02-24T11:35:43.355Z] API Profile GET userId=7 role=TRADESPERSON
+[2026-02-24T11:35:43.355Z] User.findById START id=7
+[2026-02-24T11:35:43.356Z] User.findById QUERY DONE found=true
+[2026-02-24T11:39:27.972Z] getCurrentUser ENTER
+[2026-02-24T11:39:28.074Z] getCurrentUser ENTER
+[2026-02-24T11:39:28.114Z] getCurrentUser ENTER
+[2026-02-24T11:39:28.128Z] getCurrentUser ENTER
+[2026-02-24T11:39:28.163Z] getCurrentUser ENTER
+[2026-02-24T11:39:28.196Z] getCurrentUser ENTER
+[2026-02-24T11:39:28.395Z] getCurrentUser ENTER
+[2026-02-24T11:39:28.449Z] getCurrentUser ENTER
+[2026-02-24T11:39:28.471Z] getCurrentUser ENTER
+[2026-02-24T11:39:28.481Z] getCurrentUser ENTER
+[2026-02-24T11:39:28.486Z] getCurrentUser ENTER
+[2026-02-24T11:39:28.487Z] getCurrentUser ENTER
+[2026-02-24T11:39:28.491Z] getCurrentUser ENTER
+[2026-02-24T11:39:28.495Z] getCurrentUser ENTER
+[2026-02-24T11:39:28.500Z] getCurrentUser ENTER
+[2026-02-24T11:39:28.514Z] getCurrentUser ENTER
+[2026-02-24T11:39:28.516Z] getCurrentUser ENTER
+[2026-02-24T11:39:28.540Z] getCurrentUser ENTER
+[2026-02-24T11:39:28.545Z] getCurrentUser ENTER
+[2026-02-24T11:39:28.569Z] getCurrentUser ENTER
+[2026-02-24T11:39:28.569Z] getCurrentUser ENTER
+[2026-02-24T11:41:17.379Z] User.findById START id=2
+[2026-02-24T11:41:17.391Z] User.findById QUERY DONE found=false
+[2026-02-24T11:41:17.410Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T11:41:17.410Z] User.findById START id=2
+[2026-02-24T11:41:17.419Z] User.findById START id=2
+[2026-02-24T11:41:17.446Z] User.findById QUERY DONE found=false
+[2026-02-24T11:41:17.451Z] User.findById QUERY DONE found=false
+[2026-02-24T11:41:17.554Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T11:41:17.555Z] User.findById START id=2
+[2026-02-24T11:41:17.567Z] User.findById QUERY DONE found=false
+[2026-02-24T11:41:19.648Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T11:41:19.648Z] User.findById START id=2
+[2026-02-24T11:41:19.649Z] User.findById QUERY DONE found=false
+[2026-02-24T11:43:11.404Z] User.findById START id=2
+[2026-02-24T11:43:11.407Z] User.findById QUERY DONE found=true
+[2026-02-24T11:43:11.414Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T11:43:11.414Z] User.findById START id=2
+[2026-02-24T11:43:11.418Z] User.findById START id=2
+[2026-02-24T11:43:11.420Z] User.findById QUERY DONE found=true
+[2026-02-24T11:43:11.423Z] User.findById QUERY DONE found=true
+[2026-02-24T11:43:11.523Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T11:43:11.524Z] User.findById START id=2
+[2026-02-24T11:43:11.524Z] User.findById QUERY DONE found=true
+[2026-02-24T11:43:13.350Z] getCurrentUser ENTER
+[2026-02-24T11:43:13.352Z] JWT verified for userId: 2
+[2026-02-24T11:43:13.353Z] User.findById START id=2
+[2026-02-24T11:43:13.356Z] User.findById QUERY DONE found=true
+[2026-02-24T11:43:13.356Z] User findById result: true
+[2026-02-24T11:43:39.359Z] getCurrentUser ENTER
+[2026-02-24T11:44:27.675Z] getCurrentUser ENTER
+[2026-02-24T11:44:27.676Z] JWT verified for userId: 3
+[2026-02-24T11:44:27.676Z] User.findById START id=3
+[2026-02-24T11:44:27.680Z] User.findById QUERY DONE found=true
+[2026-02-24T11:44:27.680Z] User findById result: true
+[2026-02-24T11:44:27.881Z] API Profile GET userId=3 role=HOMEOWNER
+[2026-02-24T11:44:27.882Z] User.findById START id=3
+[2026-02-24T11:44:27.896Z] User.findById QUERY DONE found=true
+[2026-02-24T11:44:27.982Z] API Profile GET userId=3 role=HOMEOWNER
+[2026-02-24T11:44:27.982Z] User.findById START id=3
+[2026-02-24T11:44:27.984Z] User.findById QUERY DONE found=true
+[2026-02-24T11:44:43.102Z] API Profile GET userId=3 role=HOMEOWNER
+[2026-02-24T11:44:43.102Z] User.findById START id=3
+[2026-02-24T11:44:43.104Z] User.findById QUERY DONE found=true
+[2026-02-24T11:44:43.109Z] User.findById START id=3
+[2026-02-24T11:44:43.111Z] User.findById QUERY DONE found=true
+[2026-02-24T11:44:43.119Z] User.findById START id=3
+[2026-02-24T11:44:43.122Z] User.findById QUERY DONE found=true
+[2026-02-24T11:44:43.323Z] API Profile GET userId=3 role=HOMEOWNER
+[2026-02-24T11:44:43.324Z] User.findById START id=3
+[2026-02-24T11:44:43.325Z] User.findById QUERY DONE found=true
+[2026-02-24T11:44:48.822Z] getCurrentUser ENTER
+[2026-02-24T11:44:48.822Z] JWT verified for userId: 3
+[2026-02-24T11:44:48.822Z] User.findById START id=3
+[2026-02-24T11:44:48.824Z] User.findById QUERY DONE found=true
+[2026-02-24T11:44:48.825Z] User findById result: true
+[2026-02-24T11:44:48.929Z] API Profile GET userId=3 role=HOMEOWNER
+[2026-02-24T11:44:48.929Z] User.findById START id=3
+[2026-02-24T11:44:48.937Z] User.findById QUERY DONE found=true
+[2026-02-24T11:44:54.320Z] getCurrentUser ENTER
+[2026-02-24T11:44:54.320Z] getCurrentUser ENTER
+[2026-02-24T11:44:54.320Z] JWT verified for userId: 3
+[2026-02-24T11:44:54.320Z] User.findById START id=3
+[2026-02-24T11:44:54.321Z] JWT verified for userId: 3
+[2026-02-24T11:44:54.321Z] User.findById START id=3
+[2026-02-24T11:44:54.323Z] User.findById QUERY DONE found=true
+[2026-02-24T11:44:54.323Z] User findById result: true
+[2026-02-24T11:44:54.323Z] User.findById QUERY DONE found=true
+[2026-02-24T11:44:54.323Z] User findById result: true
+[2026-02-24T11:44:54.516Z] User.findById START id=3
+[2026-02-24T11:44:54.518Z] User.findById QUERY DONE found=true
+[2026-02-24T11:45:10.511Z] User.findById START id=2
+[2026-02-24T11:45:10.513Z] User.findById QUERY DONE found=true
+[2026-02-24T11:45:10.516Z] User.findById START id=2
+[2026-02-24T11:45:10.518Z] User.findById QUERY DONE found=true
+[2026-02-24T11:45:10.521Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T11:45:10.522Z] User.findById START id=2
+[2026-02-24T11:45:10.526Z] User.findById QUERY DONE found=true
+[2026-02-24T11:45:14.828Z] getCurrentUser ENTER
+[2026-02-24T11:45:14.829Z] JWT verified for userId: 2
+[2026-02-24T11:45:14.829Z] User.findById START id=2
+[2026-02-24T11:45:14.831Z] User.findById QUERY DONE found=true
+[2026-02-24T11:45:14.831Z] User findById result: true
+[2026-02-24T11:45:32.930Z] User.findById START id=2
+[2026-02-24T11:45:32.932Z] User.findById START id=2
+[2026-02-24T11:45:32.934Z] User.findById QUERY DONE found=true
+[2026-02-24T11:45:32.935Z] User.findById QUERY DONE found=true
+[2026-02-24T11:45:32.939Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T11:45:32.939Z] User.findById START id=2
+[2026-02-24T11:45:32.940Z] User.findById QUERY DONE found=true
+[2026-02-24T11:50:47.752Z] User.findById START id=2
+[2026-02-24T11:50:47.754Z] User.findById QUERY DONE found=true
+[2026-02-24T11:50:47.759Z] User.findById START id=2
+[2026-02-24T11:50:47.760Z] User.findById QUERY DONE found=true
+[2026-02-24T11:50:52.462Z] User.findById START id=2
+[2026-02-24T11:50:52.465Z] User.findById START id=2
+[2026-02-24T11:50:52.466Z] User.findById QUERY DONE found=true
+[2026-02-24T11:50:52.470Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T11:50:52.470Z] User.findById START id=2
+[2026-02-24T11:50:52.471Z] User.findById QUERY DONE found=true
+[2026-02-24T11:50:52.474Z] User.findById QUERY DONE found=true
+[2026-02-24T11:50:52.589Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T11:50:52.589Z] User.findById START id=2
+[2026-02-24T11:50:52.590Z] User.findById QUERY DONE found=true
+[2026-02-24T11:50:59.982Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T11:50:59.982Z] User.findById START id=2
+[2026-02-24T11:50:59.984Z] User.findById START id=2
+[2026-02-24T11:50:59.986Z] User.findById START id=2
+[2026-02-24T11:50:59.988Z] User.findById QUERY DONE found=true
+[2026-02-24T11:50:59.989Z] User.findById QUERY DONE found=true
+[2026-02-24T11:50:59.992Z] User.findById QUERY DONE found=true
+[2026-02-24T11:51:00.099Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T11:51:00.099Z] User.findById START id=2
+[2026-02-24T11:51:00.100Z] User.findById QUERY DONE found=true
+[2026-02-24T11:51:06.613Z] User.findById START id=2
+[2026-02-24T11:51:06.615Z] User.findById START id=2
+[2026-02-24T11:51:06.619Z] User.findById QUERY DONE found=true
+[2026-02-24T11:51:06.620Z] User.findById QUERY DONE found=true
+[2026-02-24T11:51:13.946Z] User.findById START id=2
+[2026-02-24T11:51:13.947Z] User.findById START id=2
+[2026-02-24T11:51:13.950Z] User.findById QUERY DONE found=true
+[2026-02-24T11:51:13.952Z] User.findById QUERY DONE found=true
+[2026-02-24T11:51:43.332Z] API Profile GET userId=3 role=HOMEOWNER
+[2026-02-24T11:51:43.332Z] User.findById START id=3
+[2026-02-24T11:51:43.338Z] User.findById QUERY DONE found=true
+[2026-02-24T11:51:43.727Z] getCurrentUser ENTER
+[2026-02-24T11:51:43.727Z] getCurrentUser ENTER
+[2026-02-24T11:51:43.728Z] JWT verified for userId: 3
+[2026-02-24T11:51:43.728Z] User.findById START id=3
+[2026-02-24T11:51:43.728Z] JWT verified for userId: 3
+[2026-02-24T11:51:43.728Z] User.findById START id=3
+[2026-02-24T11:51:43.730Z] User.findById QUERY DONE found=true
+[2026-02-24T11:51:43.730Z] User findById result: true
+[2026-02-24T11:51:43.731Z] User.findById QUERY DONE found=true
+[2026-02-24T11:51:43.731Z] User findById result: true
+[2026-02-24T11:51:43.861Z] User.findById START id=3
+[2026-02-24T11:51:43.863Z] User.findById QUERY DONE found=true
+[2026-02-24T11:51:45.035Z] getCurrentUser ENTER
+[2026-02-24T11:51:45.036Z] JWT verified for userId: 3
+[2026-02-24T11:51:45.036Z] User.findById START id=3
+[2026-02-24T11:51:45.038Z] User.findById QUERY DONE found=true
+[2026-02-24T11:51:45.038Z] User findById result: true
+[2026-02-24T11:51:46.161Z] User.findById START id=3
+[2026-02-24T11:51:46.162Z] User.findById QUERY DONE found=true
+[2026-02-24T11:51:47.359Z] getCurrentUser ENTER
+[2026-02-24T11:51:47.359Z] getCurrentUser ENTER
+[2026-02-24T11:51:47.359Z] JWT verified for userId: 3
+[2026-02-24T11:51:47.359Z] User.findById START id=3
+[2026-02-24T11:51:47.360Z] JWT verified for userId: 3
+[2026-02-24T11:51:47.360Z] User.findById START id=3
+[2026-02-24T11:51:47.362Z] User.findById QUERY DONE found=true
+[2026-02-24T11:51:47.362Z] User findById result: true
+[2026-02-24T11:51:47.362Z] User.findById QUERY DONE found=true
+[2026-02-24T11:51:47.362Z] User findById result: true
+[2026-02-24T11:51:47.472Z] User.findById START id=3
+[2026-02-24T11:51:47.474Z] User.findById QUERY DONE found=true
+[2026-02-24T11:51:47.893Z] getCurrentUser ENTER
+[2026-02-24T11:51:47.893Z] JWT verified for userId: 3
+[2026-02-24T11:51:47.893Z] User.findById START id=3
+[2026-02-24T11:51:47.895Z] User.findById QUERY DONE found=true
+[2026-02-24T11:51:47.895Z] User findById result: true
+[2026-02-24T11:51:48.000Z] API Profile GET userId=3 role=HOMEOWNER
+[2026-02-24T11:51:48.000Z] User.findById START id=3
+[2026-02-24T11:51:48.001Z] User.findById QUERY DONE found=true
+[2026-02-24T11:51:48.513Z] API Profile GET userId=3 role=HOMEOWNER
+[2026-02-24T11:51:48.513Z] User.findById START id=3
+[2026-02-24T11:51:48.514Z] User.findById QUERY DONE found=true
+[2026-02-24T11:51:56.747Z] API Profile GET userId=3 role=HOMEOWNER
+[2026-02-24T11:51:56.747Z] User.findById START id=3
+[2026-02-24T11:51:56.749Z] User.findById START id=3
+[2026-02-24T11:51:56.752Z] User.findById START id=3
+[2026-02-24T11:51:56.760Z] User.findById QUERY DONE found=true
+[2026-02-24T11:51:56.761Z] User.findById QUERY DONE found=true
+[2026-02-24T11:51:56.765Z] User.findById QUERY DONE found=true
+[2026-02-24T11:52:23.943Z] User.findById START id=3
+[2026-02-24T11:52:23.945Z] API Profile GET userId=3 role=HOMEOWNER
+[2026-02-24T11:52:23.945Z] User.findById START id=3
+[2026-02-24T11:52:23.947Z] User.findById START id=3
+[2026-02-24T11:52:23.950Z] User.findById QUERY DONE found=true
+[2026-02-24T11:52:23.950Z] User.findById QUERY DONE found=true
+[2026-02-24T11:52:23.951Z] User.findById QUERY DONE found=true
+[2026-02-24T11:56:15.619Z] API Profile GET userId=3 role=HOMEOWNER
+[2026-02-24T11:56:15.619Z] User.findById START id=3
+[2026-02-24T11:56:15.621Z] User.findById START id=3
+[2026-02-24T11:56:15.622Z] User.findById QUERY DONE found=true
+[2026-02-24T11:56:15.625Z] User.findById QUERY DONE found=true
+[2026-02-24T11:56:15.629Z] User.findById START id=3
+[2026-02-24T11:56:15.634Z] User.findById QUERY DONE found=true
+[2026-02-24T11:56:15.733Z] API Profile GET userId=3 role=HOMEOWNER
+[2026-02-24T11:56:15.733Z] User.findById START id=3
+[2026-02-24T11:56:15.734Z] User.findById QUERY DONE found=true
+[2026-02-24T12:05:16.151Z] getCurrentUser ENTER
+[2026-02-24T12:07:51.875Z] API Profile GET userId=7 role=TRADESPERSON
+[2026-02-24T12:07:51.875Z] User.findById START id=7
+[2026-02-24T12:07:51.877Z] User.findById QUERY DONE found=false
+[2026-02-24T12:07:57.857Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T12:07:57.857Z] User.findById START id=2
+[2026-02-24T12:07:57.862Z] User.findById START id=2
+[2026-02-24T12:07:57.862Z] User.findById QUERY DONE found=true
+[2026-02-24T12:07:57.864Z] User.findById QUERY DONE found=true
+[2026-02-24T12:07:57.997Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T12:07:57.997Z] User.findById START id=2
+[2026-02-24T12:07:58.001Z] User.findById QUERY DONE found=true
+[2026-02-24T12:07:58.003Z] User.findById START id=2
+[2026-02-24T12:07:58.003Z] User.findById QUERY DONE found=true
+[2026-02-24T12:21:38.911Z] getCurrentUser ENTER
+[2026-02-24T12:21:38.974Z] getCurrentUser ENTER
+[2026-02-24T12:21:38.983Z] getCurrentUser ENTER
+[2026-02-24T12:21:38.989Z] getCurrentUser ENTER
+[2026-02-24T12:21:38.996Z] getCurrentUser ENTER
+[2026-02-24T12:21:39.001Z] getCurrentUser ENTER
+[2026-02-24T12:21:39.045Z] getCurrentUser ENTER
+[2026-02-24T12:21:39.056Z] getCurrentUser ENTER
+[2026-02-24T12:21:39.065Z] getCurrentUser ENTER
+[2026-02-24T12:21:39.066Z] getCurrentUser ENTER
+[2026-02-24T12:21:39.069Z] getCurrentUser ENTER
+[2026-02-24T12:21:39.073Z] getCurrentUser ENTER
+[2026-02-24T12:21:39.073Z] getCurrentUser ENTER
+[2026-02-24T12:21:39.076Z] getCurrentUser ENTER
+[2026-02-24T12:21:39.078Z] getCurrentUser ENTER
+[2026-02-24T12:21:39.078Z] getCurrentUser ENTER
+[2026-02-24T12:21:39.080Z] getCurrentUser ENTER
+[2026-02-24T12:21:39.083Z] getCurrentUser ENTER
+[2026-02-24T12:21:39.087Z] getCurrentUser ENTER
+[2026-02-24T12:21:39.091Z] getCurrentUser ENTER
+[2026-02-24T12:21:39.112Z] getCurrentUser ENTER
+[2026-02-24T12:28:09.175Z] User.findById START id=5
+[2026-02-24T12:28:09.184Z] User.findById START id=5
+[2026-02-24T12:28:09.189Z] User.findById QUERY DONE found=false
+[2026-02-24T12:28:09.205Z] API Profile GET userId=5 role=TRADESPERSON
+[2026-02-24T12:28:09.205Z] User.findById START id=5
+[2026-02-24T12:28:09.231Z] User.findById QUERY DONE found=false
+[2026-02-24T12:28:09.239Z] User.findById QUERY DONE found=false
+[2026-02-24T12:28:09.598Z] API Profile GET userId=5 role=TRADESPERSON
+[2026-02-24T12:28:09.598Z] User.findById START id=5
+[2026-02-24T12:28:09.599Z] User.findById QUERY DONE found=false
+[2026-02-24T12:31:33.977Z] User.findById START id=5
+[2026-02-24T12:31:33.979Z] User.findById START id=5
+[2026-02-24T12:31:33.979Z] User.findById QUERY DONE found=false
+[2026-02-24T12:31:33.981Z] User.findById QUERY DONE found=false
+[2026-02-24T12:31:33.986Z] API Profile GET userId=5 role=TRADESPERSON
+[2026-02-24T12:31:33.986Z] User.findById START id=5
+[2026-02-24T12:31:33.989Z] User.findById QUERY DONE found=false
+[2026-02-24T12:31:34.095Z] API Profile GET userId=5 role=TRADESPERSON
+[2026-02-24T12:31:34.095Z] User.findById START id=5
+[2026-02-24T12:31:34.097Z] User.findById QUERY DONE found=false
+[2026-02-24T12:31:38.267Z] API Profile GET userId=5 role=TRADESPERSON
+[2026-02-24T12:31:38.267Z] User.findById START id=5
+[2026-02-24T12:31:38.268Z] User.findById QUERY DONE found=false
+[2026-02-24T12:32:55.802Z] User.findById START id=2
+[2026-02-24T12:32:55.806Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T12:32:55.806Z] User.findById START id=2
+[2026-02-24T12:32:55.807Z] User.findById QUERY DONE found=true
+[2026-02-24T12:32:55.810Z] User.findById QUERY DONE found=true
+[2026-02-24T12:32:55.814Z] User.findById START id=2
+[2026-02-24T12:32:55.819Z] User.findById QUERY DONE found=true
+[2026-02-24T12:32:55.906Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T12:32:55.906Z] User.findById START id=2
+[2026-02-24T12:32:55.907Z] User.findById QUERY DONE found=true
+[2026-02-24T12:32:59.864Z] getCurrentUser ENTER
+[2026-02-24T12:32:59.866Z] JWT verified for userId: 2
+[2026-02-24T12:32:59.866Z] User.findById START id=2
+[2026-02-24T12:32:59.870Z] User.findById QUERY DONE found=true
+[2026-02-24T12:32:59.870Z] User findById result: true
+[2026-02-24T12:35:26.125Z] getCurrentUser ENTER
+[2026-02-24T12:35:26.126Z] JWT verified for userId: 2
+[2026-02-24T12:35:26.126Z] User.findById START id=2
+[2026-02-24T12:35:26.131Z] User.findById QUERY DONE found=true
+[2026-02-24T12:35:26.131Z] User findById result: true
+[2026-02-24T12:35:26.294Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T12:35:26.294Z] User.findById START id=2
+[2026-02-24T12:35:26.296Z] User.findById QUERY DONE found=true
+[2026-02-24T12:36:25.431Z] User.findById START id=2
+[2026-02-24T12:36:25.432Z] User.findById QUERY DONE found=true
+[2026-02-24T12:39:20.055Z] getCurrentUser ENTER
+[2026-02-24T12:39:20.057Z] JWT verified for userId: 2
+[2026-02-24T12:39:20.057Z] User.findById START id=2
+[2026-02-24T12:39:20.061Z] User.findById QUERY DONE found=true
+[2026-02-24T12:39:20.061Z] User findById result: true
+[2026-02-24T12:39:27.421Z] getCurrentUser ENTER
+[2026-02-24T12:39:27.422Z] JWT verified for userId: 2
+[2026-02-24T12:39:27.422Z] User.findById START id=2
+[2026-02-24T12:39:27.424Z] User.findById QUERY DONE found=true
+[2026-02-24T12:39:27.424Z] User findById result: true
+[2026-02-24T12:39:41.404Z] User.findById START id=2
+[2026-02-24T12:39:41.405Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T12:39:41.405Z] User.findById START id=2
+[2026-02-24T12:39:41.408Z] User.findById START id=2
+[2026-02-24T12:39:41.409Z] User.findById QUERY DONE found=true
+[2026-02-24T12:39:41.409Z] User.findById QUERY DONE found=true
+[2026-02-24T12:39:41.412Z] User.findById QUERY DONE found=true
+[2026-02-24T12:39:41.504Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T12:39:41.504Z] User.findById START id=2
+[2026-02-24T12:39:41.505Z] User.findById QUERY DONE found=true
+[2026-02-24T12:40:19.820Z] getCurrentUser ENTER
+[2026-02-24T12:40:19.821Z] getCurrentUser ENTER
+[2026-02-24T12:40:19.822Z] JWT verified for userId: 5
+[2026-02-24T12:40:19.822Z] User.findById START id=5
+[2026-02-24T12:40:19.822Z] JWT verified for userId: 5
+[2026-02-24T12:40:19.822Z] User.findById START id=5
+[2026-02-24T12:40:19.826Z] User.findById QUERY DONE found=true
+[2026-02-24T12:40:19.826Z] User findById result: true
+[2026-02-24T12:40:19.826Z] User.findById QUERY DONE found=true
+[2026-02-24T12:40:19.827Z] User findById result: true
+[2026-02-24T12:40:20.193Z] API Profile GET userId=5 role=TRADESPERSON
+[2026-02-24T12:40:20.194Z] User.findById START id=5
+[2026-02-24T12:40:20.195Z] User.findById QUERY DONE found=true
+[2026-02-24T12:42:51.389Z] API Profile GET userId=5 role=TRADESPERSON
+[2026-02-24T12:42:51.390Z] User.findById START id=5
+[2026-02-24T12:42:51.391Z] User.findById QUERY DONE found=true
+[2026-02-24T12:43:35.735Z] API Profile GET userId=5 role=TRADESPERSON
+[2026-02-24T12:43:35.736Z] User.findById START id=5
+[2026-02-24T12:43:35.737Z] User.findById START id=5
+[2026-02-24T12:43:35.740Z] User.findById START id=5
+[2026-02-24T12:43:35.741Z] User.findById QUERY DONE found=true
+[2026-02-24T12:43:35.741Z] User.findById QUERY DONE found=true
+[2026-02-24T12:43:35.745Z] User.findById QUERY DONE found=true
+[2026-02-24T12:43:35.849Z] API Profile GET userId=5 role=TRADESPERSON
+[2026-02-24T12:43:35.849Z] User.findById START id=5
+[2026-02-24T12:43:35.851Z] User.findById QUERY DONE found=true
+[2026-02-24T12:43:35.862Z] getCurrentUser ENTER
+[2026-02-24T12:43:35.862Z] getCurrentUser ENTER
+[2026-02-24T12:43:35.863Z] JWT verified for userId: 5
+[2026-02-24T12:43:35.863Z] User.findById START id=5
+[2026-02-24T12:43:35.864Z] JWT verified for userId: 5
+[2026-02-24T12:43:35.864Z] User.findById START id=5
+[2026-02-24T12:43:35.866Z] User.findById QUERY DONE found=true
+[2026-02-24T12:43:35.867Z] User findById result: true
+[2026-02-24T12:43:35.867Z] User.findById QUERY DONE found=true
+[2026-02-24T12:43:35.867Z] User findById result: true
+[2026-02-24T12:44:20.667Z] API Profile GET userId=5 role=TRADESPERSON
+[2026-02-24T12:44:20.667Z] User.findById START id=5
+[2026-02-24T12:44:20.669Z] User.findById QUERY DONE found=true
+[2026-02-24T12:45:12.282Z] getCurrentUser ENTER
+[2026-02-24T12:45:12.283Z] JWT verified for userId: 5
+[2026-02-24T12:45:12.283Z] User.findById START id=5
+[2026-02-24T12:45:12.287Z] User.findById QUERY DONE found=true
+[2026-02-24T12:45:12.287Z] User findById result: true
+[2026-02-24T12:45:12.612Z] API Profile GET userId=5 role=TRADESPERSON
+[2026-02-24T12:45:12.612Z] User.findById START id=5
+[2026-02-24T12:45:12.613Z] User.findById QUERY DONE found=true
+[2026-02-24T12:45:12.713Z] API Profile GET userId=5 role=TRADESPERSON
+[2026-02-24T12:45:12.713Z] User.findById START id=5
+[2026-02-24T12:45:12.714Z] User.findById QUERY DONE found=true
+[2026-02-24T12:45:50.897Z] User.findById START id=2
+[2026-02-24T12:45:50.901Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T12:45:50.901Z] User.findById START id=2
+[2026-02-24T12:45:50.903Z] User.findById QUERY DONE found=true
+[2026-02-24T12:45:50.907Z] User.findById START id=2
+[2026-02-24T12:45:50.907Z] User.findById QUERY DONE found=true
+[2026-02-24T12:45:50.911Z] User.findById QUERY DONE found=true
+[2026-02-24T12:45:51.009Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T12:45:51.010Z] User.findById START id=2
+[2026-02-24T12:45:51.010Z] User.findById QUERY DONE found=true
+[2026-02-24T12:45:53.343Z] getCurrentUser ENTER
+[2026-02-24T12:45:53.344Z] JWT verified for userId: 2
+[2026-02-24T12:45:53.344Z] User.findById START id=2
+[2026-02-24T12:45:53.346Z] User.findById QUERY DONE found=true
+[2026-02-24T12:45:53.347Z] User findById result: true
+[2026-02-24T12:48:18.499Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T12:48:18.499Z] User.findById START id=2
+[2026-02-24T12:48:18.503Z] User.findById QUERY DONE found=true
+[2026-02-24T12:48:18.603Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T12:48:18.603Z] User.findById START id=2
+[2026-02-24T12:48:18.604Z] User.findById QUERY DONE found=true
+[2026-02-24T12:49:02.547Z] getCurrentUser ENTER
+[2026-02-24T12:49:02.548Z] getCurrentUser ENTER
+[2026-02-24T12:49:02.550Z] JWT verified for userId: 5
+[2026-02-24T12:49:02.550Z] User.findById START id=5
+[2026-02-24T12:49:02.550Z] JWT verified for userId: 5
+[2026-02-24T12:49:02.550Z] User.findById START id=5
+[2026-02-24T12:49:02.553Z] User.findById QUERY DONE found=true
+[2026-02-24T12:49:02.553Z] User findById result: true
+[2026-02-24T12:49:02.553Z] User.findById QUERY DONE found=true
+[2026-02-24T12:49:02.553Z] User findById result: true
+[2026-02-24T12:49:02.899Z] API Profile GET userId=5 role=TRADESPERSON
+[2026-02-24T12:49:02.899Z] User.findById START id=5
+[2026-02-24T12:49:02.900Z] User.findById QUERY DONE found=true
+[2026-02-24T12:49:39.077Z] API Profile GET userId=5 role=TRADESPERSON
+[2026-02-24T12:49:39.078Z] User.findById START id=5
+[2026-02-24T12:49:39.078Z] User.findById QUERY DONE found=true
+[2026-02-24T12:49:55.337Z] getCurrentUser ENTER
+[2026-02-24T12:49:55.337Z] getCurrentUser ENTER
+[2026-02-24T12:49:55.337Z] JWT verified for userId: 5
+[2026-02-24T12:49:55.337Z] User.findById START id=5
+[2026-02-24T12:49:55.338Z] JWT verified for userId: 5
+[2026-02-24T12:49:55.338Z] User.findById START id=5
+[2026-02-24T12:49:55.340Z] User.findById QUERY DONE found=true
+[2026-02-24T12:49:55.340Z] User findById result: true
+[2026-02-24T12:49:55.340Z] User.findById QUERY DONE found=true
+[2026-02-24T12:49:55.340Z] User findById result: true
+[2026-02-24T12:50:05.845Z] getCurrentUser ENTER
+[2026-02-24T12:50:05.845Z] JWT verified for userId: 2
+[2026-02-24T12:50:05.845Z] User.findById START id=2
+[2026-02-24T12:50:05.849Z] User.findById QUERY DONE found=true
+[2026-02-24T12:50:05.849Z] User findById result: true
+[2026-02-24T12:50:06.075Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T12:50:06.075Z] User.findById START id=2
+[2026-02-24T12:50:06.080Z] User.findById QUERY DONE found=true
+[2026-02-24T12:50:32.137Z] API Profile GET userId=5 role=TRADESPERSON
+[2026-02-24T12:50:32.138Z] User.findById START id=5
+[2026-02-24T12:50:32.138Z] User.findById QUERY DONE found=true
+[2026-02-24T12:52:40.942Z] getCurrentUser ENTER
+[2026-02-24T12:52:40.942Z] JWT verified for userId: 2
+[2026-02-24T12:52:40.942Z] User.findById START id=2
+[2026-02-24T12:52:40.945Z] User.findById QUERY DONE found=true
+[2026-02-24T12:52:40.945Z] User findById result: true
+[2026-02-24T12:52:41.157Z] API Profile GET userId=2 role=ADMIN
+[2026-02-24T12:52:41.157Z] User.findById START id=2
+[2026-02-24T12:52:41.159Z] User.findById QUERY DONE found=true
+[2026-02-24T12:52:51.633Z] API Profile GET userId=5 role=TRADESPERSON
+[2026-02-24T12:52:51.633Z] User.findById START id=5
+[2026-02-24T12:52:51.634Z] User.findById QUERY DONE found=true
+[2026-02-24T12:52:55.281Z] getCurrentUser ENTER
+[2026-02-24T12:52:55.282Z] getCurrentUser ENTER
+[2026-02-24T12:52:55.282Z] JWT verified for userId: 5
+[2026-02-24T12:52:55.282Z] User.findById START id=5
+[2026-02-24T12:52:55.283Z] JWT verified for userId: 5
+[2026-02-24T12:52:55.283Z] User.findById START id=5
+[2026-02-24T12:52:55.285Z] User.findById QUERY DONE found=true
+[2026-02-24T12:52:55.285Z] User findById result: true
+[2026-02-24T12:52:55.285Z] User.findById QUERY DONE found=true
+[2026-02-24T12:52:55.285Z] User findById result: true
+[2026-02-24T12:52:58.094Z] User.findById START id=5
+[2026-02-24T12:52:58.096Z] User.findById QUERY DONE found=true
+[2026-02-24T13:52:01.247Z] getCurrentUser ENTER
+[2026-02-24T17:19:54.635Z] getCurrentUser ENTER
+[2026-02-24T22:17:56.816Z] getCurrentUser ENTER
+[2026-02-24T22:36:36.136Z] getCurrentUser ENTER
+[2026-02-25T00:53:10.711Z] getCurrentUser ENTER
+[2026-02-25T04:44:07.382Z] User.findById START id=2
+[2026-02-25T04:44:07.385Z] User.findById QUERY DONE found=true
+[2026-02-25T04:44:07.387Z] API Profile GET userId=2 role=ADMIN
+[2026-02-25T04:44:07.387Z] User.findById START id=2
+[2026-02-25T04:44:07.391Z] User.findById START id=2
+[2026-02-25T04:44:07.395Z] User.findById QUERY DONE found=true
+[2026-02-25T04:44:07.397Z] User.findById QUERY DONE found=true
+[2026-02-25T04:44:07.491Z] API Profile GET userId=2 role=ADMIN
+[2026-02-25T04:44:07.491Z] User.findById START id=2
+[2026-02-25T04:44:07.493Z] User.findById QUERY DONE found=true
+[2026-02-25T05:47:39.926Z] User.findById START id=2
+[2026-02-25T05:47:39.937Z] User.findById QUERY DONE found=true
+[2026-02-25T05:47:39.952Z] API Profile GET userId=2 role=ADMIN
+[2026-02-25T05:47:39.952Z] User.findById START id=2
+[2026-02-25T05:47:39.961Z] User.findById START id=2
+[2026-02-25T05:47:39.963Z] User.findById QUERY DONE found=true
+[2026-02-25T05:47:39.977Z] User.findById QUERY DONE found=true
+[2026-02-25T05:47:40.066Z] API Profile GET userId=2 role=ADMIN
+[2026-02-25T05:47:40.066Z] User.findById START id=2
+[2026-02-25T05:47:40.069Z] User.findById QUERY DONE found=true
+[2026-02-25T07:18:14.115Z] getCurrentUser ENTER
