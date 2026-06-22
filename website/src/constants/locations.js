@@ -679,7 +679,7 @@ export const LOCATION_DATA = {
 
 export const SOCIAL_LINKS = {
   Facebook: { icon: "FaFacebook", link: "https://www.facebook.com/profile.php?id=61588823335052" },
-  Instagram: { icon: "FaInstagram", link: "https://www.instagram.com/allcarepros189/" },
+  Instagram: { icon: "FaInstagram", link: "https://www.instagram.com/allcarepros.ca/" },
   // Twitter: { icon: "FaTwitter", link: "https://x.com/AllcareP45841" },
   YouTube: { icon: "FaYoutube", link: "https://www.youtube.com/@AllcarePros" },
   // Pinterest: { icon: "FaPinterest", link: "https://in.pinterest.com/allcarepros" }
