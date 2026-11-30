@@ -94,6 +94,11 @@ export default function Footer() {
                 </a>
               </li>
               <li>
+                <a href="/contact-support" className="hover:text-[#1149C7]">
+                  Contact Support
+                </a>
+              </li>
+              <li>
                 <a href="/careers" className="hover:text-[#1149C7]">
                   Careers
                 </a>
