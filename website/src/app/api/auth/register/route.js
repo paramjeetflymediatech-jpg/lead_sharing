@@ -3,9 +3,15 @@ import { User } from '@/models/User';
 import { TradespersonProfile } from '@/models/TradespersonProfile';
 import { hashPassword, signAuthToken } from '@/lib/auth';
 import { setAuthCookie } from '@/lib/serverAuth';
+import { verifyTurnstileRequest } from '@/lib/turnstile';
 
 export async function POST(req) {
-  const body = await req.json();
+  const body = await req.json().catch(() => ({}));
+  const turnstileCheck = await verifyTurnstileRequest(req, body);
+  if (!turnstileCheck.success) {
+    return NextResponse.json({ message: turnstileCheck.message }, { status: turnstileCheck.status });
+  }
+
   let { name, email, password, role, companyName, phone } = body;
 
   if (email) email = email.toLowerCase();

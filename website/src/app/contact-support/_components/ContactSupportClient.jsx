@@ -3,10 +3,15 @@
 import { useState } from "react";
 import { Mail, Phone, MapPin, Send, CheckCircle2, AlertCircle } from "lucide-react";
 import toast from "react-hot-toast";
+import TurnstileWidget from "@/app/components/TurnstileWidget";
+
+const TURNSTILE_ENABLED = Boolean(process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY);
 
 export default function ContactSupportClient() {
     const [loading, setLoading] = useState(false);
     const [submitted, setSubmitted] = useState(false);
+    const [turnstileToken, setTurnstileToken] = useState("");
+    const [turnstileResetKey, setTurnstileResetKey] = useState(0);
     const [formData, setFormData] = useState({
         name: "",
         email: "",
@@ -22,26 +27,33 @@ export default function ContactSupportClient() {
 
     const handleSubmit = async (e) => {
         e.preventDefault();
+        if (TURNSTILE_ENABLED && !turnstileToken) {
+            toast.error("Please complete the security verification.");
+            return;
+        }
         setLoading(true);
 
         try {
             const response = await fetch("/api/contact", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
-                body: JSON.stringify(formData)
+                body: JSON.stringify({ ...formData, turnstileToken })
             });
 
             const data = await response.json();
 
             if (data.success) {
                 setSubmitted(true);
+                setTurnstileToken("");
                 toast.success("Message sent successfully!");
             } else {
                 toast.error(data.error || "Failed to send message");
+                setTurnstileResetKey((prev) => prev + 1);
             }
         } catch (error) {
             console.error("Submission error:", error);
             toast.error("An error occurred. Please try again later.");
+            setTurnstileResetKey((prev) => prev + 1);
         } finally {
             setLoading(false);
         }
@@ -194,7 +206,12 @@ export default function ContactSupportClient() {
                                     ></textarea>
                                 </div>
 
-                                <div className="md:col-span-2 mt-4">
+                                <div className="md:col-span-2 mt-2">
+                                    <TurnstileWidget
+                                        onVerify={setTurnstileToken}
+                                        resetSignal={turnstileResetKey}
+                                        className="mb-4"
+                                    />
                                     <button
                                         disabled={loading}
                                         type="submit"

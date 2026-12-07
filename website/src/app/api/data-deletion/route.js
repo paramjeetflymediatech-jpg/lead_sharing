@@ -2,10 +2,20 @@ import { NextResponse } from "next/server";
 import pool from '@/../config/db.js';
 import { DeletionRequest } from "@/models/DeletionRequest";
 import { User } from "@/models/User";
+import { verifyTurnstileRequest } from "@/lib/turnstile";
 
 export async function POST(req) {
     try {
-        const { email, reason } = await req.json();
+        const body = await req.json().catch(() => ({}));
+        const turnstileCheck = await verifyTurnstileRequest(req, body);
+        if (!turnstileCheck.success) {
+            return NextResponse.json(
+                { message: turnstileCheck.message },
+                { status: turnstileCheck.status }
+            );
+        }
+
+        const { email, reason } = body;
 
         if (!email || !reason) {
             return NextResponse.json(

@@ -33,6 +33,7 @@ export async function apiCall(endpoint, options = {}) {
 
     const headers = {
         "Content-Type": "application/json",
+        "x-client-platform": "mobile",
         ...options.headers,
     };
 

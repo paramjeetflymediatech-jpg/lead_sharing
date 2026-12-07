@@ -3,23 +3,34 @@
 import { useState } from "react";
 import Link from "next/link";
 import { toast } from "react-hot-toast";
+import TurnstileWidget from "@/app/components/TurnstileWidget";
+
+const TURNSTILE_ENABLED = Boolean(process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY);
 
 export default function ForgotPasswordForm() {
   const [email, setEmail] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [submitted, setSubmitted] = useState(false);
+  const [turnstileToken, setTurnstileToken] = useState("");
+  const [turnstileResetKey, setTurnstileResetKey] = useState(0);
 
   async function handleSubmit(e) {
     e.preventDefault();
     setError("");
+    if (TURNSTILE_ENABLED && !turnstileToken) {
+      const msg = "Please complete the security verification.";
+      setError(msg);
+      toast.error(msg);
+      return;
+    }
     setLoading(true);
 
     try {
       const res = await fetch("/api/auth/forgot-password", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email }),
+        body: JSON.stringify({ email, turnstileToken }),
       });
 
       const data = await res.json();
@@ -33,6 +44,7 @@ export default function ForgotPasswordForm() {
     } catch (err) {
       toast.error(err.message);
       setError(err.message);
+      setTurnstileResetKey((prev) => prev + 1);
     } finally {
       setLoading(false);
     }
@@ -66,6 +78,10 @@ export default function ForgotPasswordForm() {
                     onChange={(e) => setEmail(e.target.value)}
                   />
                 </div>
+                <TurnstileWidget
+                  onVerify={setTurnstileToken}
+                  resetSignal={turnstileResetKey}
+                />
                 <button
                   type="submit"
                   disabled={loading}
@@ -80,7 +96,7 @@ export default function ForgotPasswordForm() {
               <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-emerald-100 text-3xl text-emerald-600">✓</div>
               <h1 className="text-2xl font-extrabold">Check your email</h1>
               <p className="mt-3 text-sm text-zinc-500">Reset link sent to <span className="font-bold text-black">{email}</span></p>
-              <button onClick={() => setSubmitted(false)} className="mt-8 text-sm font-bold text-[#155DFC]">Try another email</button>
+              <button onClick={() => { setSubmitted(false); setTurnstileToken(""); setTurnstileResetKey((prev) => prev + 1); }} className="mt-8 text-sm font-bold text-[#155DFC]">Try another email</button>
             </div>
           )}
         </div>

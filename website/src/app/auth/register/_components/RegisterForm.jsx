@@ -5,6 +5,9 @@ import { useSearchParams } from "next/navigation";
 import { useRouter } from "next/navigation";
 import { toast } from "react-hot-toast";
 import { EyeIcon, EyeSlashIcon } from "@heroicons/react/24/solid";
+import TurnstileWidget from "@/app/components/TurnstileWidget";
+
+const TURNSTILE_ENABLED = Boolean(process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY);
 
 
 function RegisterFormContent() {
@@ -23,6 +26,8 @@ function RegisterFormContent() {
     const [showPassword, setShowPassword] = useState(false);
     const [step, setStep] = useState(0); // 0: Details, 1: OTP
     const [registeredUserId, setRegisteredUserId] = useState(null);
+    const [turnstileToken, setTurnstileToken] = useState("");
+    const [turnstileResetKey, setTurnstileResetKey] = useState(0);
 
     // Validation states
     const [fieldErrors, setFieldErrors] = useState({
@@ -219,6 +224,11 @@ function RegisterFormContent() {
             return;
         }
 
+        if (TURNSTILE_ENABLED && !turnstileToken) {
+            toast.error("Please complete the security verification.");
+            return;
+        }
+
         setLoading(true);
 
         const body = {
@@ -226,7 +236,8 @@ function RegisterFormContent() {
             email: email.trim().toLowerCase(),
             password,
             role,
-            phone: `${countryCode}${phone.trim().replace(/\D/g, "")}`
+            phone: `${countryCode}${phone.trim().replace(/\D/g, "")}`,
+            turnstileToken
         };
 
         if (role === "TRADESPERSON") {
@@ -270,6 +281,7 @@ function RegisterFormContent() {
         } catch (err) {
             toast.error(err.message);
             setError(err.message);
+            setTurnstileResetKey((prev) => prev + 1);
         } finally {
             setLoading(false);
         }
@@ -372,6 +384,7 @@ function RegisterFormContent() {
         } catch (err) {
             toast.error(err.message);
             setError(err.message);
+            setTurnstileResetKey((prev) => prev + 1);
         } finally {
             setLoading(false);
         }
@@ -397,6 +410,7 @@ function RegisterFormContent() {
         } catch (err) {
             toast.error(err.message);
             setError(err.message);
+            setTurnstileResetKey((prev) => prev + 1);
         } finally {
             setLoading(false);
         }
@@ -628,6 +642,12 @@ function RegisterFormContent() {
                                 </div>
                             </div>
 
+                            <TurnstileWidget
+                                onVerify={setTurnstileToken}
+                                resetSignal={turnstileResetKey}
+                                className="pt-2"
+                            />
+
                             <button
                                 type="submit"
                                 disabled={loading || !isFormValid()}
@@ -648,7 +668,10 @@ function RegisterFormContent() {
                         <div className="mb-6">
                             <button
                                 type="button"
-                                onClick={() => setStep(0)}
+                                onClick={() => {
+                                    setTurnstileToken("");
+                                    setStep(0);
+                                }}
                                 className="text-xs font-bold text-[#155DFC] hover:underline"
                             >
                                 ← Edit details
@@ -680,6 +703,12 @@ function RegisterFormContent() {
                                     onChange={(e) => setOtp(e.target.value.replace(/[^0-9]/g, ""))}
                                 />
                             </div>
+
+                            <TurnstileWidget
+                                onVerify={setTurnstileToken}
+                                resetSignal={turnstileResetKey}
+                                className="pt-2"
+                            />
 
                             <button
                                 type="submit"
