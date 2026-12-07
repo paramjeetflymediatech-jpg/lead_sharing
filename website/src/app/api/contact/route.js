@@ -1,10 +1,19 @@
 import { NextResponse } from "next/server";
 import { ContactRequest } from "@/models/ContactRequest";
 import { sendEmail } from "@/lib/mail";
+import { verifyTurnstileRequest } from "@/lib/turnstile";
 
 export async function POST(request) {
     try {
-        const body = await request.json();
+        const body = await request.json().catch(() => ({}));
+        const turnstileCheck = await verifyTurnstileRequest(request, body);
+        if (!turnstileCheck.success) {
+            return NextResponse.json(
+                { success: false, error: turnstileCheck.message },
+                { status: turnstileCheck.status }
+            );
+        }
+
         const { name, email, subject, message, category } = body;
 
         // Basic validation

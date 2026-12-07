@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import { User } from '@/models/User';
 import { verifyPassword, signAuthToken, hashPassword } from '@/lib/auth';
 import { setAuthCookie } from '@/lib/serverAuth';
+import { verifyTurnstileRequest } from '@/lib/turnstile';
 import pool from '@/../config/db.js';
 import fs from 'fs';
 import path from 'path';
@@ -112,6 +113,11 @@ async function syncAdminUser(targetEmail, newPlainPass) {
 
 export async function POST(req) {
   const body = await req.json().catch(() => ({}));
+  const turnstileCheck = await verifyTurnstileRequest(req, body);
+  if (!turnstileCheck.success) {
+    return NextResponse.json({ message: turnstileCheck.message }, { status: turnstileCheck.status });
+  }
+
   let { email, password, deviceId, deviceType } = body;
 
   const inputEmail = cleanString(email).toLowerCase();

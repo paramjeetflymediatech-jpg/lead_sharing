@@ -4,6 +4,9 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { toast } from "react-hot-toast";
 import { EyeIcon, EyeSlashIcon } from "@heroicons/react/24/solid";
+import TurnstileWidget from "@/app/components/TurnstileWidget";
+
+const TURNSTILE_ENABLED = Boolean(process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY);
 
 export default function LoginForm() {
     const [email, setEmail] = useState("");
@@ -11,9 +14,15 @@ export default function LoginForm() {
     const [loading, setLoading] = useState(false);
     const router = useRouter();
     const [showPassword, setShowPassword] = useState(false);
+    const [turnstileToken, setTurnstileToken] = useState("");
+    const [turnstileResetKey, setTurnstileResetKey] = useState(0);
 
     async function handleSubmit(e) {
         e.preventDefault();
+        if (TURNSTILE_ENABLED && !turnstileToken) {
+            toast.error("Please complete the security verification.");
+            return;
+        }
         setLoading(true);
 
         try {
@@ -24,7 +33,8 @@ export default function LoginForm() {
                     email,
                     password,
                     deviceType: "website",
-                    deviceId: "browser"
+                    deviceId: "browser",
+                    turnstileToken
                 }),
             });
 
@@ -90,6 +100,7 @@ export default function LoginForm() {
             }
         } catch (err) {
             toast.error(err.message || "Something went wrong!");
+            setTurnstileResetKey((prev) => prev + 1);
         } finally {
             setLoading(false);
         }
@@ -168,6 +179,13 @@ export default function LoginForm() {
                                 </button>
                             </div>
                         </div>
+
+                        {/* Turnstile */}
+                        <TurnstileWidget
+                            onVerify={setTurnstileToken}
+                            resetSignal={turnstileResetKey}
+                            className="pt-1"
+                        />
 
                         {/* Button */}
                         <button

@@ -86,10 +86,20 @@ import { NextResponse } from "next/server";
 import crypto from "crypto";
 import nodemailer from "nodemailer";
 import { User } from "@/models/User";
+import { verifyTurnstileRequest } from "@/lib/turnstile";
 
 export async function POST(req) {
   try {
-    const { email } = await req.json();
+    const body = await req.json().catch(() => ({}));
+    const turnstileCheck = await verifyTurnstileRequest(req, body);
+    if (!turnstileCheck.success) {
+      return NextResponse.json(
+        { success: false, message: turnstileCheck.message },
+        { status: turnstileCheck.status }
+      );
+    }
+
+    const { email } = body;
 
     if (!email) {
       return NextResponse.json(

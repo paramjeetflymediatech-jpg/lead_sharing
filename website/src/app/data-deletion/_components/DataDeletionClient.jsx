@@ -4,6 +4,9 @@ import { useState } from "react";
 import { toast } from "react-hot-toast";
 import { Trash2, ShieldAlert, CheckCircle2, ArrowLeft } from "lucide-react";
 import Link from "next/link";
+import TurnstileWidget from "@/app/components/TurnstileWidget";
+
+const TURNSTILE_ENABLED = Boolean(process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY);
 
 export default function DataDeletionClient() {
     const [formData, setFormData] = useState({
@@ -12,6 +15,8 @@ export default function DataDeletionClient() {
     });
     const [loading, setLoading] = useState(false);
     const [submitted, setSubmitted] = useState(false);
+    const [turnstileToken, setTurnstileToken] = useState("");
+    const [turnstileResetKey, setTurnstileResetKey] = useState(0);
 
     const handleChange = (e) => {
         const { name, value } = e.target;
@@ -20,26 +25,33 @@ export default function DataDeletionClient() {
 
     const handleSubmit = async (e) => {
         e.preventDefault();
+        if (TURNSTILE_ENABLED && !turnstileToken) {
+            toast.error("Please complete the security verification.");
+            return;
+        }
         setLoading(true);
 
         try {
             const res = await fetch("/api/data-deletion", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
-                body: JSON.stringify(formData)
+                body: JSON.stringify({ ...formData, turnstileToken })
             });
 
             const data = await res.json();
 
             if (res.ok) {
                 setSubmitted(true);
+                setTurnstileToken("");
                 toast.success("Request submitted successfully");
             } else {
                 toast.error(data.message || "Failed to submit request");
+                setTurnstileResetKey((prev) => prev + 1);
             }
         } catch (error) {
             console.error("Submission error:", error);
             toast.error("Something went wrong. Please try again later.");
+            setTurnstileResetKey((prev) => prev + 1);
         } finally {
             setLoading(false);
         }
@@ -120,6 +132,11 @@ export default function DataDeletionClient() {
                                     className="w-full bg-gray-50 border border-gray-100 rounded-2xl p-4 outline-none focus:ring-4 focus:ring-blue-100 transition-all text-sm text-gray-900 font-medium placeholder:text-gray-300 min-h-[120px]"
                                 />
                             </div>
+
+                            <TurnstileWidget
+                                onVerify={setTurnstileToken}
+                                resetSignal={turnstileResetKey}
+                            />
 
                             <button
                                 type="submit"

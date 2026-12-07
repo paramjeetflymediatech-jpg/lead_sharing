@@ -4,6 +4,9 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { ShieldCheckIcon, KeyIcon, EnvelopeIcon, EyeIcon, EyeSlashIcon, ArrowRightOnRectangleIcon } from "@heroicons/react/24/outline";
+import TurnstileWidget from "@/app/components/TurnstileWidget";
+
+const TURNSTILE_ENABLED = Boolean(process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY);
 
 export default function AdminLogin() {
   const router = useRouter();
@@ -11,9 +14,15 @@ export default function AdminLogin() {
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
   const [showPassword, setShowPassword] = useState(false);
+  const [turnstileToken, setTurnstileToken] = useState("");
+  const [turnstileResetKey, setTurnstileResetKey] = useState(0);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    if (TURNSTILE_ENABLED && !turnstileToken) {
+      setError("Please complete the security verification.");
+      return;
+    }
     setLoading(true);
     setError("");
 
@@ -21,7 +30,12 @@ export default function AdminLogin() {
       const res = await fetch("/api/auth/login", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(formData),
+        body: JSON.stringify({
+          ...formData,
+          deviceType: "website",
+          deviceId: "admin-browser",
+          turnstileToken,
+        }),
       });
 
       const data = await res.json();
@@ -32,6 +46,7 @@ export default function AdminLogin() {
       router.refresh();
     } catch (err) {
       setError(err.message);
+      setTurnstileResetKey((prev) => prev + 1);
     } finally {
       setLoading(false);
     }
@@ -111,6 +126,11 @@ export default function AdminLogin() {
                 </div>
               </div>
             </div>
+
+            <TurnstileWidget
+              onVerify={setTurnstileToken}
+              resetSignal={turnstileResetKey}
+            />
 
             <button
               type="submit"
