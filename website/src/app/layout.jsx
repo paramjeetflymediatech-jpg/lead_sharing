@@ -11,6 +11,7 @@ export const metadata = {
 
 import { AuthProvider } from "@/context/AuthContext";
 import { getGlobalSeoSchema, getGlobalScripts } from "@/lib/seo-helper";
+import ChristmasDecorations from "./components/ChristmasDecorations";
 
 /**
  * Parses a raw HTML string and extracts <meta> and <script> tags
@@ -68,7 +69,7 @@ export default async function RootLayout({ children }) {
   const headElements = parseHeadTags(headerScripts);
 
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" data-theme="christmas" suppressHydrationWarning>
       <head>
         {globalSchema && (
           <script
@@ -78,7 +79,8 @@ export default async function RootLayout({ children }) {
         )}
         {headElements}
       </head>
-      <body className="antialiased bg-zinc-50 text-zinc-900" suppressHydrationWarning>
+      <body className="antialiased bg-[#fdfbf7] text-zinc-900" suppressHydrationWarning>
+        <ChristmasDecorations />
         <AuthProvider>
           {children}
         </AuthProvider>

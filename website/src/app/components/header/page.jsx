@@ -169,20 +169,44 @@ export default function Header() {
   };
 
   return (
-    <header className="w-full bg-white border-b border-zinc-200 sticky top-0 z-50 font-sans">
-      <div className="mx-auto max-w-7xl px-4 lg:px-6 h-16 lg:h-20 flex justify-between items-center bg-white relative z-50">
-        {/* Logo */}
-        <a href="/" className="flex items-center gap-2 group flex-shrink-0">
+    <header className="w-full bg-[#fefaf6] border-b border-red-100 sticky top-0 z-50 font-sans">
+      {/* Festive Holiday Greeting Banner */}
+      <div className="bg-gradient-to-r from-[#14532d] via-[#991b1b] to-[#14532d] text-white text-xs font-semibold py-2 px-4 text-center pt-3">
+        <div className="mx-auto max-w-7xl flex items-center justify-center gap-2 flex-wrap">
+          <svg aria-hidden="true" viewBox="0 0 24 24" className="w-4 h-4 text-[#fde047] shrink-0" fill="none" stroke="currentColor" strokeWidth="2">
+            <path strokeLinecap="round" d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07" />
+          </svg>
+          <span>
+            Season&apos;s Greetings from All Care Pros — Trusted local pros ready for your holiday &amp; winter projects
+          </span>
+          <Link
+            href="/create-job"
+            className="inline-flex items-center rounded-full bg-white/15 px-2.5 py-0.5 text-[11px] font-bold text-[#fde047] hover:bg-white/25 transition-colors"
+          >
+            Post a Job →
+          </Link>
+        </div>
+      </div>
+
+      <div className="mx-auto max-w-7xl px-4 lg:px-6 h-16 lg:h-20 flex justify-between items-center bg-[#fefaf6]">
+        {/* Logo with Festive Holly Accent */}
+        <a href="/" className="relative flex items-center gap-2 group flex-shrink-0">
           <img
             src="/allcarepros-logo.png"
             alt="All Care Pros"
             className="h-8 lg:h-10 w-auto object-contain"
           />
-          {/* {user && (
-            <span className="text-base lg:text-xl font-bold text-[#1a1a1a] tracking-tight group-hover:text-[#1149C7] transition-colors lg:inline">
-              All Care Pros
-            </span>
-          )} */}
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 32 32"
+            className="w-5 h-5 -ml-1 -mt-4 shrink-0"
+          >
+            <path d="M8 20 C12 10, 20 8, 26 16 C20 18, 14 20, 8 20 Z" fill="#166534" />
+            <path d="M16 8 C22 10, 26 16, 22 24 C17 20, 15 14, 16 8 Z" fill="#15803d" />
+            <circle cx="15" cy="18" r="2.6" fill="#dc2626" />
+            <circle cx="19" cy="16" r="2.3" fill="#b91c1c" />
+            <circle cx="17.5" cy="20.5" r="2.2" fill="#ef4444" />
+          </svg>
         </a>
 
 
@@ -194,7 +218,7 @@ export default function Header() {
 
           {/* Find a Trade Dropdown */}
           <div
-            className="relative h-full flex items-center cursor-pointer"
+            className="h-full flex items-center cursor-pointer"
             onClick={() => {
               setActiveDropdown(activeDropdown === 'trades' ? null : 'trades');
               setShowUserMenu(false);
@@ -208,7 +232,7 @@ export default function Header() {
             {/* Mega Menu */}
             {activeDropdown === 'trades' && (
               <div
-                className="fixed left-0 top-20 w-full bg-white border-t border-gray-100 shadow-xl z-40 animate-in fade-in slide-in-from-top-2 duration-200 cursor-default"
+                className="absolute left-0 top-full w-full bg-white border-t border-red-100 shadow-xl z-40 animate-in fade-in slide-in-from-top-2 duration-200 cursor-default"
                 onClick={(e) => e.stopPropagation()}
               >
                 <div className="max-w-7xl mx-auto flex min-h-[600px] max-h-[80vh]">
@@ -255,7 +279,7 @@ export default function Header() {
 
           {/* Advice Centre Dropdown */}
           <div
-            className="relative h-full flex items-center cursor-pointer"
+            className="h-full flex items-center cursor-pointer"
             onClick={() => {
               setActiveDropdown(activeDropdown === 'advice' ? null : 'advice');
               setShowUserMenu(false);
@@ -268,7 +292,7 @@ export default function Header() {
 
             {activeDropdown === 'advice' && (
               <div
-                className="fixed left-0 top-20 w-full bg-white border-t border-gray-100 shadow-xl z-40 animate-in fade-in slide-in-from-top-2 duration-200 cursor-default"
+                className="absolute left-0 top-full w-full bg-white border-t border-red-100 shadow-xl z-40 animate-in fade-in slide-in-from-top-2 duration-200 cursor-default"
                 onClick={(e) => e.stopPropagation()}
               >
                 <div className="max-w-7xl mx-auto flex min-h-[600px] max-h-[80vh]">
@@ -315,7 +339,7 @@ export default function Header() {
 
           {/* Location Dropdown */}
           <div
-            className="relative h-full flex items-center cursor-pointer"
+            className="h-full flex items-center cursor-pointer"
             onClick={() => {
               setActiveDropdown(activeDropdown === 'location' ? null : 'location');
               setShowUserMenu(false);
@@ -328,7 +352,7 @@ export default function Header() {
 
             {activeDropdown === 'location' && (
               <div
-                className="fixed left-0 top-20 w-full bg-white border-t border-gray-100 shadow-xl z-40 animate-in fade-in slide-in-from-top-2 duration-200 cursor-default"
+                className="absolute left-0 top-full w-full bg-white border-t border-red-100 shadow-xl z-40 animate-in fade-in slide-in-from-top-2 duration-200 cursor-default"
                 onClick={(e) => e.stopPropagation()}
               >
                 <style jsx global>{`
@@ -408,7 +432,7 @@ export default function Header() {
                 }}
                 className="flex items-center gap-2 text-sm font-bold text-gray-700 hover:text-[#1149C7] transition-all"
               >
-                <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-[#1149C7] overflow-hidden border border-blue-200">
+                <div className="w-10 h-10 rounded-full bg-red-50 flex items-center justify-center text-[#b91c1c] overflow-hidden border border-red-200">
                   {user.profile_image || user.profileImage ? (
                     <img
                       src={user.profile_image || user.profileImage}
@@ -487,6 +511,8 @@ export default function Header() {
 
           {/* Mobile Menu Button */}
           <button
+            type="button"
+            aria-label={isMobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
             className="text-gray-700 p-2"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
@@ -497,7 +523,7 @@ export default function Header() {
 
       {/* Mobile Menu Overlay */}
       {isMobileMenuOpen && (
-        <div className="lg:hidden fixed inset-0 top-16 bg-white z-[999] overflow-y-auto scrollbar-hide border-t border-gray-100 shadow-xl">
+        <div className="lg:hidden absolute left-0 right-0 top-full h-[calc(100dvh-6rem)] bg-white z-[999] overflow-y-auto scrollbar-hide border-t border-red-100 shadow-xl">
           <div className="flex flex-col min-h-[calc(100vh-4rem)] p-4">
 
             {/* Menu Items Section */}
@@ -679,6 +705,8 @@ export default function Header() {
           </div>
         </div>
       )}
+      {/* Festive Hairline Accent */}
+      <div aria-hidden="true" className="h-[3px] w-full bg-gradient-to-r from-[#14532d] via-[#b91c1c] to-[#d97706]" />
     </header>
   );
 }

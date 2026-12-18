@@ -50,7 +50,7 @@ export default function Testimonials() {
     }, [testimonials.length]);
 
     return (
-        <section className="py-8 sm:py-12 md:py-16 px-4 sm:px-6 bg-zinc-50">
+        <section className="py-8 sm:py-12 md:py-16 px-4 sm:px-6 bg-[#f8f4ee]">
             <div className="max-w-7xl mx-auto">
                 {/* Header */}
                 <div className="text-center mb-4 xs:mb-5 sm:mb-6 md:mb-8 lg:mb-12">
@@ -58,7 +58,7 @@ export default function Testimonials() {
                         Join our group of happy customers
                     </h2>
                     <div className="flex items-center justify-center gap-1 xs:gap-1.5 sm:gap-2 mt-2 xs:mt-2.5 sm:mt-3 md:mt-4">
-                        <div className="flex text-[#1149C7]">
+                        <div className="flex text-[#d97706]">
                             {[1, 2, 3, 4, 5].map(i => <StarIcon key={i} className="w-3.5 h-3.5 xs:w-4 xs:h-4 sm:w-5 sm:h-5 md:w-6 md:h-6" />)}
                         </div>
                         <span className="font-bold text-xs xs:text-sm sm:text-base md:text-lg">
@@ -79,12 +79,12 @@ export default function Testimonials() {
                             return (
                                 <div
                                     key={offset}
-                                    className="bg-white p-3 xs:p-4 sm:p-5 md:p-6 lg:p-8 rounded-md xs:rounded-lg shadow-sm border border-gray-100 transition-all duration-500"
+                                    className="bg-white p-3 xs:p-4 sm:p-5 md:p-6 lg:p-8 rounded-md xs:rounded-lg shadow-sm border border-red-100/80 transition-all duration-500"
                                 >
                                     <h3 className="font-bold text-sm xs:text-base sm:text-lg mb-1.5 xs:mb-2">
                                         {t.title}
                                     </h3>
-                                    <div className="flex text-[#1149C7] mb-2 xs:mb-2.5 sm:mb-3 md:mb-4">
+                                    <div className="flex text-[#d97706] mb-2 xs:mb-2.5 sm:mb-3 md:mb-4">
                                         {[1, 2, 3, 4, 5].map(k => (
                                             <StarIcon key={k} className="w-3 h-3 xs:w-3.5 xs:h-3.5 sm:w-4 sm:h-4" />
                                         ))}

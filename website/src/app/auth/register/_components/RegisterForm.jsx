@@ -433,8 +433,8 @@ function RegisterFormContent() {
         <div className="relative flex flex-1 w-full flex-col items-center justify-center px-4 py-12 overflow-hidden">
 
             {/* Unique UI element: Decorative Background Blur */}
-            <div className="absolute -bottom-[10%] -right-[10%] h-[300px] w-[300px] rounded-full bg-[#155DFC] opacity-10 blur-[100px]" />
-            <div className="absolute -top-[5%] -left-[5%] h-[200px] w-[200px] rounded-full bg-[#155DFC] opacity-5 blur-[80px]" />
+            <div className="absolute -bottom-[10%] -right-[10%] h-[300px] w-[300px] rounded-full bg-[#b91c1c] opacity-10 blur-[100px]" />
+            <div className="absolute -top-[5%] -left-[5%] h-[200px] w-[200px] rounded-full bg-[#166534] opacity-10 blur-[80px]" />
 
             <div className="relative z-10 w-full max-w-md">
                 {/* Header */}

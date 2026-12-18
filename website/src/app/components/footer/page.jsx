@@ -9,15 +9,22 @@ const socialIcons = [
 ]
 export default function Footer() {
   return (
-    <footer className="bg-white border-t border-zinc-200">
+    <footer className="bg-[#fefaf6] border-t border-red-100">
+      <div aria-hidden="true" className="h-1 w-full bg-gradient-to-r from-[#14532d] via-[#b91c1c] to-[#d97706]" />
       <div className="mx-auto max-w-7xl px-4 sm:px-6 py-10">
-        {/* Logo */}
-        <div className="mb-8 flex justify-start sm:justify-start">
+        {/* Logo + Holiday Note */}
+        <div className="mb-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <img
             src="/allcarepros-logo.png"
             alt="All Care Pros"
             className="h-10 sm:h-12 w-auto object-contain"
           />
+          <div className="inline-flex items-center gap-2 self-start sm:self-auto rounded-full border border-red-200 bg-white px-4 py-1.5 text-xs font-bold text-[#991b1b] shadow-sm">
+            <svg aria-hidden="true" viewBox="0 0 24 24" className="w-4 h-4 text-[#166534]" fill="none" stroke="currentColor" strokeWidth="2">
+              <path strokeLinecap="round" d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07" />
+            </svg>
+            <span>Wishing you a warm &amp; joyful holiday season</span>
+          </div>
         </div>
 
         {/* Footer Grid */}
@@ -192,8 +199,8 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="border-t border-gray-200 mt-10 pt-6">
-          <div className="flex flex-col sm:flex-row justify-between items-center gap-3 text-xs sm:text-sm text-gray-500 text-center sm:text-left">
+        <div className="mt-10 rounded-2xl bg-[#14532d] px-6 py-4 text-white shadow-sm">
+          <div className="flex flex-col sm:flex-row justify-between items-center gap-3 text-xs sm:text-sm text-white/90 text-center sm:text-left">
             <p>© 2026 All Care Pros. All Rights Reserved</p>
             <p>
               Designed & Developed by{" "}
@@ -201,7 +208,7 @@ export default function Footer() {
                 href="https://flymediatech.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[#1149C7] font-medium hover:underline"
+                className="text-[#fde047] font-semibold hover:underline"
               >
                 Fly Media Technology
               </a>
