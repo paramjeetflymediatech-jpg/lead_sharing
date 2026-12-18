@@ -77,7 +77,7 @@ export default function DashboardLayout({ children, navItems, user }) {
     };
 
     return (
-        <div className="min-h-screen bg-zinc-50 dark:bg-black font-sans">
+        <div className="min-h-screen bg-[#fdfbf7] dark:bg-black font-sans">
             {/* Mobile Sidebar Overlay */}
             {isSidebarOpen && (
                 <div
@@ -88,11 +88,13 @@ export default function DashboardLayout({ children, navItems, user }) {
 
             {/* Sidebar */}
             <aside className={`
-        fixed top-0 left-0 z-50 h-screen w-72 bg-white dark:bg-zinc-900 border-r border-zinc-200 dark:border-zinc-800
+        fixed top-0 left-0 z-50 h-screen w-72 bg-[#fefaf6] dark:bg-zinc-900 border-r border-red-100 dark:border-zinc-800
         transition-transform duration-300 ease-in-out xl:translate-x-0
         ${isSidebarOpen ? "translate-x-0" : "-translate-x-full"}
       `}>
                 <div className="flex flex-col h-full">
+                    {/* Festive Top Accent */}
+                    <div aria-hidden="true" className="h-1 w-full bg-gradient-to-r from-[#14532d] via-[#b91c1c] to-[#d97706]" />
                     {/* Logo Section */}
                     <div className="p-6 flex items-center justify-between">
                         <Link href="/" className="flex items-center">
@@ -180,7 +182,7 @@ export default function DashboardLayout({ children, navItems, user }) {
             {/* Main Content Wrapper */}
             <div className="xl:pl-72 flex flex-col min-h-screen max-w-full overflow-x-hidden">
                 {/* Header */}
-                <header className="sticky top-0 z-30 flex items-center justify-between px-6 h-20 bg-white/80 dark:bg-black/50 backdrop-blur-md border-b border-zinc-200 dark:border-zinc-800">
+                <header className="sticky top-0 z-30 flex items-center justify-between px-6 h-20 bg-[#fefaf6]/90 dark:bg-black/50 backdrop-blur-md border-b border-red-100 dark:border-zinc-800">
                     <div className="flex items-center xl:hidden">
                         <Link href="/" className="flex items-center">
                             <img
@@ -191,10 +193,14 @@ export default function DashboardLayout({ children, navItems, user }) {
                         </Link>
                     </div>
 
-                    <div className="flex-1 px-4 xl:px-0">
-                        <h2 className="text-sm font-bold text-zinc-400 uppercase tracking-widest hidden sm:block">
+                    <div className="flex-1 px-4 xl:px-0 flex items-center gap-3">
+                        <h2 className="text-sm font-bold text-zinc-500 uppercase tracking-widest hidden sm:block">
                             Welcome Back, {user?.name?.split(' ')[0] || user?.email?.split('@')[0]}
                         </h2>
+                        <span className="hidden md:inline-flex items-center gap-1.5 rounded-full border border-red-200 bg-white px-3 py-1 text-[11px] font-bold text-[#991b1b] shadow-xs">
+                            <span aria-hidden="true" className="inline-block h-1.5 w-1.5 rounded-full bg-[#166534]" />
+                            Happy Holidays
+                        </span>
                     </div>
 
                     <div className="flex items-center gap-4">

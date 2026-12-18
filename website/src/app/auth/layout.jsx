@@ -5,7 +5,7 @@ import Footer from "../components/footer/page";
 
 export default function AuthLayout({ children }) {
     return (
-        <div className="flex min-h-screen flex-col bg-white">
+        <div className="flex min-h-screen flex-col bg-[#fdfbf7]">
             <Header />
             {children}
 

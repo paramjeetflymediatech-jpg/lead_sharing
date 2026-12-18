@@ -308,7 +308,7 @@ export default function LeadsharingHome({ location }) {
     };
 
     return (
-        <div className="flex flex-col min-h-screen bg-white font-sans text-zinc-900" suppressHydrationWarning>
+        <div className="flex flex-col min-h-screen bg-[#fdfbf7] font-sans text-zinc-900" suppressHydrationWarning>
 
             {/* --- HERO SECTION (With Background Slider) --- */}
             <section ref={jobFormRef} className="relative w-full min-h-[450px] xs:min-h-[500px] sm:min-h-[550px] md:min-h-[600px] lg:min-h-[650px] py-10 xs:py-12 sm:py-16 md:py-20 lg:py-24 px-3 xs:px-4 sm:px-6 lg:px-8 text-center flex flex-col justify-center">
@@ -326,12 +326,18 @@ export default function LeadsharingHome({ location }) {
                             loading={index === 0 ? "eager" : "lazy"}
                             decoding="async"
                         />
-                        <div className="absolute inset-0 bg-black/60 bg-gradient-to-t from-black/80 via-transparent to-black/30"></div>
+                        <div className="absolute inset-0 bg-gradient-to-t from-[#1a0b0e]/85 via-[#14532d]/45 to-[#7f1d1d]/55"></div>
                     </div>
                 ))}
 
                 {/* Content */}
                 <div className="relative mx-auto max-w-4xl space-y-3 xs:space-y-4 sm:space-y-5 md:space-y-6 lg:space-y-8 z-20 px-2 xs:px-3 sm:px-4 md:px-0">
+                    <div className="inline-flex items-center gap-2 rounded-full border border-[#fde047]/40 bg-[#14532d]/80 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-[#fde047] shadow-md backdrop-blur-sm">
+                        <svg aria-hidden="true" viewBox="0 0 24 24" className="w-3.5 h-3.5" fill="none" stroke="currentColor" strokeWidth="2.2">
+                            <path strokeLinecap="round" d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07" />
+                        </svg>
+                        <span>Holiday Season • Vetted Local Pros</span>
+                    </div>
                     <h1 className="text-xl xs:text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-5xl font-extrabold tracking-tight text-white drop-shadow-lg relative inline-block leading-tight">
                         {location ? (
                             <>
@@ -361,7 +367,7 @@ export default function LeadsharingHome({ location }) {
                 <div className="text-center mb-5 xs:mb-6 sm:mb-8 md:mb-10 lg:mb-12">
                     <h2 className="text-xl xs:text-2xl sm:text-2xl md:text-3xl lg:text-3xl font-extrabold text-gray-900 inline-block relative px-2">
                         Our most popular jobs
-                        <div className="h-0.5 xs:h-1 w-1/2 xs:w-2/5 sm:w-1/3 bg-green-600 mx-auto mt-1.5 xs:mt-2 rounded"></div>
+                        <div className="h-0.5 xs:h-1 w-1/2 xs:w-2/5 sm:w-1/3 bg-gradient-to-r from-[#b91c1c] via-[#d97706] to-[#166534] mx-auto mt-1.5 xs:mt-2 rounded"></div>
                     </h2>
                 </div>
 
@@ -395,7 +401,7 @@ export default function LeadsharingHome({ location }) {
             </section>
 
             {/* --- HOW IT WORKS --- */}
-            <section className="bg-zinc-50 py-8 sm:py-12 md:py-16 px-4 sm:px-6">
+            <section className="bg-[#f8f4ee] py-8 sm:py-12 md:py-16 px-4 sm:px-6">
                 <div className="max-w-7xl mx-auto">
                     <div className="text-center mb-5 xs:mb-6 sm:mb-8 md:mb-10 lg:mb-12">
                         <h2 className="text-xl xs:text-2xl sm:text-2xl md:text-3xl lg:text-3xl font-bold text-gray-900 px-2">How our service works</h2>
@@ -413,7 +419,7 @@ export default function LeadsharingHome({ location }) {
                             />
                             <div className="absolute inset-0 bg-white/80"></div>
                             <div className="relative h-full p-3 xs:p-4 sm:p-5 md:p-6 lg:p-8 flex flex-col justify-center text-left">
-                                <span className="text-blue-600 font-bold mb-1 xs:mb-1.5 sm:mb-2 text-xs xs:text-sm sm:text-base">Step 1</span>
+                                <span className="text-[#b91c1c] font-bold mb-1 xs:mb-1.5 sm:mb-2 text-xs xs:text-sm sm:text-base">Step 1</span>
                                 <h3 className="text-base xs:text-lg sm:text-xl md:text-xl lg:text-2xl font-bold mb-1.5 xs:mb-2 sm:mb-2.5 md:mb-3 lg:mb-4 text-gray-900">Post your job for free</h3>
                                 <p className="text-gray-700 text-xs xs:text-sm sm:text-base md:text-base lg:text-lg leading-relaxed">
                                     Describe your project using our simple form. Whether it’s a leaky tap or a full renovation, we’ll capture the details to get you accurate pricing.
@@ -432,7 +438,7 @@ export default function LeadsharingHome({ location }) {
                             />
                             <div className="absolute inset-0 bg-white/80"></div>
                             <div className="relative h-full p-3 xs:p-4 sm:p-5 md:p-6 lg:p-8 flex flex-col justify-center text-left">
-                                <span className="text-blue-600 font-bold mb-1 xs:mb-1.5 sm:mb-2 text-xs xs:text-sm sm:text-base">Step 2</span>
+                                <span className="text-[#166534] font-bold mb-1 xs:mb-1.5 sm:mb-2 text-xs xs:text-sm sm:text-base">Step 2</span>
                                 <h3 className="text-base xs:text-lg sm:text-xl md:text-xl lg:text-2xl font-bold mb-1.5 xs:mb-2 sm:mb-2.5 md:mb-3 lg:mb-4 text-gray-900">Get quotes</h3>
                                 <p className="text-gray-700 text-xs xs:text-sm sm:text-base md:text-base lg:text-lg leading-relaxed">
                                     Sit back as rated professionals review your job. You’ll receive competitive quotes from available experts ready to help.
@@ -451,7 +457,7 @@ export default function LeadsharingHome({ location }) {
                             />
                             <div className="absolute inset-0 bg-white/80"></div>
                             <div className="relative h-full p-3 xs:p-4 sm:p-5 md:p-6 lg:p-8 flex flex-col justify-center text-left">
-                                <span className="text-blue-600 font-bold mb-1 xs:mb-1.5 sm:mb-2 text-xs xs:text-sm sm:text-base">Step 3</span>
+                                <span className="text-[#b91c1c] font-bold mb-1 xs:mb-1.5 sm:mb-2 text-xs xs:text-sm sm:text-base">Step 3</span>
                                 <h3 className="text-base xs:text-lg sm:text-xl md:text-xl lg:text-2xl font-bold mb-1.5 xs:mb-2 sm:mb-2.5 md:mb-3 lg:mb-4 text-gray-900">Choose a tradesperson</h3>
                                 <p className="text-gray-700 text-xs xs:text-sm sm:text-base md:text-base lg:text-lg leading-relaxed">
                                     Don't just guess. View full profiles, read verified reviews from neighbors, and browse past work galleries to pick your perfect match.
@@ -472,7 +478,7 @@ export default function LeadsharingHome({ location }) {
             </section>
 
             {/* --- APP DOWNLOAD SECTION --- */}
-            <section className="relative overflow-hidden py-14 sm:py-16 md:py-20 px-4 sm:px-6 text-white" style={{ background: 'linear-gradient(135deg, #0d3bbf 0%, #1149C7 50%, #1a5ce8 100%)' }}>
+            <section className="relative overflow-hidden py-14 sm:py-16 md:py-20 px-4 sm:px-6 text-white" style={{ background: 'linear-gradient(135deg, #14532d 0%, #166534 45%, #991b1b 100%)' }}>
                 <div className="absolute top-[-60px] left-[-60px] w-64 h-64 rounded-full opacity-10" style={{ background: 'radial-gradient(circle, #ffffff, transparent)' }} />
                 <div className="absolute bottom-[-80px] right-[-40px] w-80 h-80 rounded-full opacity-10" style={{ background: 'radial-gradient(circle, #ffffff, transparent)' }} />
                 <div className="absolute top-1/2 left-1/3 w-40 h-40 rounded-full opacity-5" style={{ background: 'radial-gradient(circle, #ffffff, transparent)' }} />
@@ -577,7 +583,7 @@ export default function LeadsharingHome({ location }) {
             </section>
 
             {/* --- CHECKLIST SECTION --- */}
-            <section className="py-8 sm:py-12 md:py-16 px-4 sm:px-6 bg-white border-b border-gray-200">
+            <section className="py-8 sm:py-12 md:py-16 px-4 sm:px-6 bg-[#fdfbf7] border-b border-red-100">
                 <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-4 xs:gap-5 sm:gap-6 md:gap-8 lg:gap-12">
                     <div className="flex-shrink-0">
                         <DocumentCheckIcon className="w-16 h-16 xs:w-20 xs:h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 lg:w-32 lg:h-32 text-[#1149C7]" />
@@ -593,7 +599,7 @@ export default function LeadsharingHome({ location }) {
             <Testimonials />
 
             {/* --- ALL TRADES & SERVICES (Optimized with Dynamic Directory and Pagination) --- */}
-            <section ref={allTradesRef} className="py-8 sm:py-12 md:py-16 px-4 sm:px-6 bg-white">
+            <section ref={allTradesRef} className="py-8 sm:py-12 md:py-16 px-4 sm:px-6 bg-[#fdfbf7]">
                 <div className="max-w-7xl mx-auto">
                     <div className="flex flex-col sm:flex-row items-baseline justify-between gap-4 border-b border-gray-200 pb-4 mb-8">
                         <div>

@@ -82,9 +82,9 @@ export default function ContactSupportClient() {
     }
 
     return (
-        <div className="min-h-screen bg-zinc-50">
+        <div className="min-h-screen bg-[#fdfbf7]">
             {/* Hero Section */}
-            <div className="bg-[#1149C7] text-white py-20 px-4">
+            <div className="bg-gradient-to-br from-[#14532d] via-[#166534] to-[#991b1b] text-white py-20 px-4">
                 <div className="max-w-4xl mx-auto text-center">
                     <h1 className="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight">Contact Support</h1>
                     <p className="text-xl md:text-2xl opacity-90 font-medium">
